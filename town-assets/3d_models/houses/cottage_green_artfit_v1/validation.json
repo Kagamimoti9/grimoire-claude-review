@@ -1,0 +1,52 @@
+{
+  "glb_reload": true,
+  "bounds": [
+    [
+      -3.7669999599456787,
+      0.0,
+      -2.9075000286102295
+    ],
+    [
+      3.7669999599456787,
+      6.744999885559082,
+      2.9075000286102295
+    ]
+  ],
+  "dimensions_W_D_H": [
+    7.533999919891357,
+    5.815000057220459,
+    6.744999885559082
+  ],
+  "triangles": 11839,
+  "materials": 25,
+  "embedded_images": 25,
+  "all_images_embedded": true,
+  "sampler": [
+    {
+      "magFilter": 9728,
+      "minFilter": 9728,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "bytes": 1012072,
+  "front": "-Z",
+  "up": "Y",
+  "godot_tested": false,
+  "source": "approved concept board crops",
+  "nondegenerate_triangles": true,
+  "rendered_from_embedded_glb_textures": true,
+  "renderer": "VTK 9.6.2, orthographic",
+  "preview_angles": [
+    "front yaw 0 pitch 5",
+    "left oblique",
+    "right oblique",
+    "rear oblique"
+  ],
+  "geometry_glb_reload": true,
+  "limitations": [
+    "concept sheet crops, no standalone high-resolution elevations",
+    "side gable geometry reconciled approximately with front hip roof",
+    "Godot runtime/collision not tested"
+  ]
+}
