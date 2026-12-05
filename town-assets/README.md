@@ -1,0 +1,27 @@
+# GRIMOIRE 街アセット置き場
+
+街まわりの素材を種類別に集めた保管庫（コピー）。作業用プロジェクト側の原本はそのまま。
+整理: 2026-12-06 Muse（Director指示）
+
+## 3d_models/
+- houses/hero_house_v3_2/ — 本編の主人公宅 v3.2（ChatGPT作、2026-12-06納品）。GLB＋顔別テクスチャ一式＋README＋validation.json。Godot描画検証済み。法線なし。
+- houses/minaka_facade_v1/ — 普通の民家（ファサード投影）cottage_facade_projection_v1.glb。庭シーン採用モデル（Director決定 2026-12-06）。法線なし。
+- houses/cottage_relief_v2/ — cottage_chat_relief_roof_v2.glb。3Dラインのパイロット標準（Director承認 2026-12-04）。
+- props/fountain_remake.glb — 噴水リメイク（Work作、2026-12-04）。3D採用判断まで保留中。changes.md 同梱。
+- scenery/surroundings.glb — 庭シーンの周囲（木・丘）。
+- scenery/cottage_reference_refined.glb — 初期コテージ（庭シーン初版）。
+
+## 2d_assets/
+- props_garden_v1/ — 庭シーン小物9点（樽・木箱・ベンチ・街灯・吊り看板・植木鉢・花箱・袋・当たり影）。props v1納品分。
+- props_bakery_v1/ — パン屋小物8点（パン木箱・りんご箱・小麦粉袋・看板・樽・花樽・花箱・積み木箱）＋placement.json＋プレビュー。2026-12-06納品。
+- characters/hero.png — 主人公スプライト（庭シーン用）。
+
+## floor_materials/
+- ground_cobblestone.png / ground_grass.png — 地面テクスチャ2種。
+- ground.gdshader — 地面ブレンド用シェーダー（庭シーンのもの）。
+
+## 注意
+- 家GLBは両方とも法線データなし。点光源を当てる場合は読み込み時に法線生成が要る。
+- 民家のiPhone白飛び問題は切り分け中（walk版ビルド参照）。
+
+- houses/item_shop_artfit_v1/ — 道具屋 (ChatGPT artfit, 2026-12-06): GLB 5,072 tris, 28 textures, 法線なし（Godot生成）。約8.0×6.0×5.9m。正面=売り場カウンター＋日よけ＋壺看板＋塔。Muse検品済み（正面・側面レンダ確認）
