@@ -1,0 +1,215 @@
+{
+  "front": "-Z",
+  "up": "Y",
+  "texture_filter": "nearest",
+  "sprites": [
+    {
+      "id": "barrel",
+      "label": "木樽",
+      "file": "sprites/barrel.png",
+      "size_px": [
+        309,
+        415
+      ],
+      "content_size_px": [
+        293,
+        399
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        154.5,
+        407
+      ],
+      "height_m": 0.82,
+      "width_m": 0.6022,
+      "pixel_size_m": 0.0020551378446115286,
+      "position_m": [
+        3.48,
+        0,
+        -1.82
+      ]
+    },
+    {
+      "id": "barrel_flowers",
+      "label": "花入り木樽",
+      "file": "sprites/barrel_flowers.png",
+      "size_px": [
+        332,
+        431
+      ],
+      "content_size_px": [
+        316,
+        415
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        166.0,
+        423
+      ],
+      "height_m": 1.03,
+      "width_m": 0.7843,
+      "pixel_size_m": 0.0024819277108433734,
+      "position_m": [
+        2.88,
+        0,
+        -3.16
+      ]
+    },
+    {
+      "id": "bread_crate",
+      "label": "パンの木箱",
+      "file": "sprites/bread_crate.png",
+      "size_px": [
+        294,
+        344
+      ],
+      "content_size_px": [
+        278,
+        328
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        147.0,
+        336
+      ],
+      "height_m": 0.78,
+      "width_m": 0.6611,
+      "pixel_size_m": 0.002378048780487805,
+      "position_m": [
+        -1.91,
+        0,
+        -3.25
+      ]
+    },
+    {
+      "id": "apple_crate",
+      "label": "りんごの木箱",
+      "file": "sprites/apple_crate.png",
+      "size_px": [
+        318,
+        305
+      ],
+      "content_size_px": [
+        302,
+        289
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        159.0,
+        297
+      ],
+      "height_m": 0.63,
+      "width_m": 0.6583,
+      "pixel_size_m": 0.002179930795847751,
+      "position_m": [
+        3.58,
+        0,
+        -3.13
+      ]
+    },
+    {
+      "id": "flower_box",
+      "label": "木製花箱",
+      "file": "sprites/flower_box.png",
+      "size_px": [
+        408,
+        275
+      ],
+      "content_size_px": [
+        392,
+        259
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        204.0,
+        267
+      ],
+      "height_m": 0.62,
+      "width_m": 0.9384,
+      "pixel_size_m": 0.002393822393822394,
+      "position_m": [
+        -0.96,
+        0,
+        -2.78
+      ]
+    },
+    {
+      "id": "flour_sack",
+      "label": "小麦粉の麻袋",
+      "file": "sprites/flour_sack.png",
+      "size_px": [
+        295,
+        337
+      ],
+      "content_size_px": [
+        279,
+        321
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        147.5,
+        329
+      ],
+      "height_m": 0.76,
+      "width_m": 0.6606,
+      "pixel_size_m": 0.002367601246105919,
+      "position_m": [
+        -2.78,
+        0,
+        -3.25
+      ]
+    },
+    {
+      "id": "bread_signboard",
+      "label": "立て看板",
+      "file": "sprites/bread_signboard.png",
+      "size_px": [
+        329,
+        351
+      ],
+      "content_size_px": [
+        313,
+        335
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        164.5,
+        343
+      ],
+      "height_m": 0.92,
+      "width_m": 0.8596,
+      "pixel_size_m": 0.002746268656716418,
+      "position_m": [
+        0.42,
+        0,
+        -3.28
+      ]
+    },
+    {
+      "id": "stacked_crates",
+      "label": "積み木箱",
+      "file": "sprites/stacked_crates.png",
+      "size_px": [
+        344,
+        341
+      ],
+      "content_size_px": [
+        328,
+        325
+      ],
+      "padding_px": 8,
+      "pivot_px": [
+        172.0,
+        333
+      ],
+      "height_m": 0.95,
+      "width_m": 0.9588,
+      "pixel_size_m": 0.0029230769230769228,
+      "position_m": [
+        -3.48,
+        0,
+        -1.78
+      ]
+    }
+  ]
+}
