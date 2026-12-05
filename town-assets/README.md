@@ -29,3 +29,4 @@
 - houses/magic_lab_artfit_v1/ — 魔法研究工房 (ChatGPT artfit, 2026-12-06): GLB 10,378 tris, 43 textures, 法線なし。約9.6×6.9×6.9m。紫屋根＋星のバラ窓＋塔＋温室棟。Muse検品済み（正面・側面レンダ確認）
 - 2d_assets/chapter1_work_v1/ — 第1章素材一式（ChatGPT Work / Astra軽、2026-12-06）: キャラ絵5・キャラドット5（各24コマ）・モンスター8種（各16コマ）・UIアトラス12部品。Director承認済み。描き直し済み（characters_art/redraw/：エルナ顔・ノア全身・ノア顔、ドット準拠、透過PNG。輪郭に色フリンジあり＝統合時にデフリンジ処理する）。背景は透過未処理（まだら背景のためマッティング処理が必要）
 - houses/library_artfit_v1/ — 図書館 (ChatGPT artfit, 2026-12-06): GLB 24,539 tris, 25 textures, 法線なし。約17.4×10.5×12.2m。双子の紫ドーム塔＋星のバラ窓＋開いた本のレリーフ。Muse検品済み（正面・斜めレンダ確認）
+- 2d_assets/chapter1_magic_fx/ — 第1章追加魔法FX（ChatGPT Work、2026-12-06）: 35シート全300コマ＋状態アイコン8種。Muse検証済み：全シート寸法＝仕様通り、RGBA透過、セル境界のはみ出し0、空コマなし。そのままGodotに載せられる

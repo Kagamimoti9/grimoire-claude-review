@@ -1,0 +1,647 @@
+{
+  "layout": "horizontal",
+  "sheets": [
+    {
+      "id": "A01",
+      "name": "craft_material_awaken",
+      "path": "craft/craft_material_awaken.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A01.webp"
+    },
+    {
+      "id": "A02",
+      "name": "craft_convergence",
+      "path": "craft/craft_convergence.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 12,
+      "hframes": 12,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A02.webp"
+    },
+    {
+      "id": "A03",
+      "name": "craft_discovery",
+      "path": "craft/craft_discovery.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 12,
+      "hframes": 12,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A03.webp"
+    },
+    {
+      "id": "A04",
+      "name": "book_inscription",
+      "path": "craft/book_inscription.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A04.webp"
+    },
+    {
+      "id": "A05",
+      "name": "book_registration",
+      "path": "craft/book_registration.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 10,
+      "hframes": 10,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A05.webp"
+    },
+    {
+      "id": "A06",
+      "name": "book_page_turn",
+      "path": "craft/book_page_turn.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A06.webp"
+    },
+    {
+      "id": "A07",
+      "name": "element_awaken",
+      "path": "craft/element_awaken.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A07.webp"
+    },
+    {
+      "id": "A08",
+      "name": "book_resonance",
+      "path": "craft/book_resonance.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/A08.webp"
+    },
+    {
+      "id": "B01",
+      "name": "status_burn_loop",
+      "path": "status/status_burn_loop.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B01.webp"
+    },
+    {
+      "id": "B02",
+      "name": "status_seal_loop",
+      "path": "status/status_seal_loop.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B02.webp"
+    },
+    {
+      "id": "B03",
+      "name": "status_barrier_loop",
+      "path": "status/status_barrier_loop.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B03.webp"
+    },
+    {
+      "id": "B04",
+      "name": "barrier_hit",
+      "path": "status/barrier_hit.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 6,
+      "hframes": 6,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B04.webp"
+    },
+    {
+      "id": "B05",
+      "name": "barrier_break",
+      "path": "status/barrier_break.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B05.webp"
+    },
+    {
+      "id": "B06",
+      "name": "heal_aura",
+      "path": "status/heal_aura.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B06.webp"
+    },
+    {
+      "id": "B07",
+      "name": "mp_restore",
+      "path": "status/mp_restore.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B07.webp"
+    },
+    {
+      "id": "B08",
+      "name": "guard_impact",
+      "path": "status/guard_impact.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "hframes": 6,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/B08.webp"
+    },
+    {
+      "id": "C01",
+      "name": "guardian_charge_loop",
+      "path": "enemy/guardian_charge_loop.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C01.webp"
+    },
+    {
+      "id": "C02",
+      "name": "guardian_magic_shockwave",
+      "path": "enemy/guardian_magic_shockwave.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 12,
+      "hframes": 12,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C02.webp"
+    },
+    {
+      "id": "C03",
+      "name": "guardian_core_exposed",
+      "path": "enemy/guardian_core_exposed.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C03.webp"
+    },
+    {
+      "id": "C04",
+      "name": "guardian_activate",
+      "path": "enemy/guardian_activate.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 10,
+      "hframes": 10,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C04.webp"
+    },
+    {
+      "id": "C05",
+      "name": "guardian_shutdown",
+      "path": "enemy/guardian_shutdown.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 10,
+      "hframes": 10,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C05.webp"
+    },
+    {
+      "id": "C06",
+      "name": "stone_fist_impact",
+      "path": "enemy/stone_fist_impact.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/C06.webp"
+    },
+    {
+      "id": "D01",
+      "name": "field_freeze_spread",
+      "path": "field/field_freeze_spread.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 12,
+      "hframes": 12,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D01.webp"
+    },
+    {
+      "id": "D02",
+      "name": "field_ice_path_loop",
+      "path": "field/field_ice_path_loop.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D02.webp"
+    },
+    {
+      "id": "D03",
+      "name": "field_heat_activate",
+      "path": "field/field_heat_activate.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D03.webp"
+    },
+    {
+      "id": "D04",
+      "name": "field_electric_activate",
+      "path": "field/field_electric_activate.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D04.webp"
+    },
+    {
+      "id": "D05",
+      "name": "ancient_device_activate",
+      "path": "field/ancient_device_activate.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D05.webp"
+    },
+    {
+      "id": "D06",
+      "name": "sealed_door_resonance",
+      "path": "field/sealed_door_resonance.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 10,
+      "hframes": 10,
+      "vframes": 1,
+      "priority": 0,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D06.webp"
+    },
+    {
+      "id": "D07",
+      "name": "return_passage_unlock",
+      "path": "field/return_passage_unlock.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D07.webp"
+    },
+    {
+      "id": "D08",
+      "name": "material_harvest",
+      "path": "field/material_harvest.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 6,
+      "hframes": 6,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/D08.webp"
+    },
+    {
+      "id": "E01",
+      "name": "license_awarded",
+      "path": "story/license_awarded.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 10,
+      "hframes": 10,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/E01.webp"
+    },
+    {
+      "id": "E02",
+      "name": "magic_photograph",
+      "path": "story/magic_photograph.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 1,
+      "loop": false,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/E02.webp"
+    },
+    {
+      "id": "E03",
+      "name": "living_magic_fire",
+      "path": "story/living_magic_fire.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 2,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/E03.webp"
+    },
+    {
+      "id": "E04",
+      "name": "magic_lamp_loop",
+      "path": "story/magic_lamp_loop.png",
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 2,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/E04.webp"
+    },
+    {
+      "id": "E05",
+      "name": "recovery_device_loop",
+      "path": "story/recovery_device_loop.png",
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": 8,
+      "hframes": 8,
+      "vframes": 1,
+      "priority": 0,
+      "loop": true,
+      "fps": 12,
+      "origin": "center",
+      "preview": "previews/E05.webp"
+    }
+  ],
+  "icons": [
+    {
+      "name": "燃焼",
+      "path": "icons/burn.png",
+      "index": 0
+    },
+    {
+      "name": "刻印",
+      "path": "icons/seal.png",
+      "index": 1
+    },
+    {
+      "name": "結界",
+      "path": "icons/barrier.png",
+      "index": 2
+    },
+    {
+      "name": "防御",
+      "path": "icons/guard.png",
+      "index": 3
+    },
+    {
+      "name": "魔力充填",
+      "path": "icons/charge.png",
+      "index": 4
+    },
+    {
+      "name": "核露出",
+      "path": "icons/core_exposed.png",
+      "index": 5
+    },
+    {
+      "name": "HP回復",
+      "path": "icons/hp_restore.png",
+      "index": 6
+    },
+    {
+      "name": "MP回復",
+      "path": "icons/mp_restore.png",
+      "index": 7
+    }
+  ],
+  "icon_atlas": "icons/status_icons_atlas.png",
+  "icon_cell_size": [
+    64,
+    64
+  ]
+}
