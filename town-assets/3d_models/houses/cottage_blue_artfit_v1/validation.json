@@ -1,0 +1,45 @@
+{
+  "bounds": [
+    [
+      -3.3582000732421875,
+      0.0,
+      -2.8359999656677246
+    ],
+    [
+      3.3582000732421875,
+      6.212399959564209,
+      2.5999999046325684
+    ]
+  ],
+  "dimensions_W_D_H": [
+    6.716400146484375,
+    5.435999870300293,
+    6.212399959564209
+  ],
+  "triangles": 12633,
+  "materials": 21,
+  "sampler": "NEAREST",
+  "front": "-Z",
+  "up": "Y",
+  "godot_tested": false,
+  "embedded_images": 21,
+  "glb_bytes": 2309864,
+  "samplers": [
+    {
+      "magFilter": 9728,
+      "minFilter": 9728,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "side_roof_windows": "flush simplified roof windows; front silhouette prioritized",
+  "source_front": "approved full resolution front image",
+  "source_side_rear": "cropped from approved four-view sheet",
+  "ground_props": false,
+  "rendered_views": [
+    "front_5deg",
+    "preview",
+    "other_side",
+    "rear"
+  ]
+}

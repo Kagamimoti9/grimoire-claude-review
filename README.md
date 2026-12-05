@@ -15,7 +15,7 @@ AIゲームスタジオの新作RPG「GRIMOIRE」の仕様書と素材を、外�
 - `production-assets/` — 2D本編の素材（プレート、キャラクター、敵、エフェクト、UI等 241点）
 - `town-assets/` — 街まわりの3D/2D素材
   - `3d_models/houses/hero_house_v3_2/` — 本編の主人公宅v3.2（GLB＋テクスチャ）
-  - `3d_models/houses/minaka_facade_v1/` — 普通の民家（ファサード投影GLB）
+  - `3d_models/houses/cottage_blue_artfit_v1/` — 普通の民家（青瓦GLB、庭シーン採用・旧ファサード民家と入替 2026-12-06）
   - `3d_models/houses/cottage_relief_v2/` — 3Dパイロット標準の小屋
   - `3d_models/props/` `3d_models/scenery/` — 噴水、周囲モデル
   - `2d_assets/` — 小物PNG（庭v1、パン屋v1）、主人公スプライト
