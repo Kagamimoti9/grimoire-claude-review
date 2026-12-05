@@ -1,0 +1,28 @@
+{
+  "bounds": [
+    [
+      -3.336699962615967,
+      0.0,
+      -3.009999990463257
+    ],
+    [
+      4.026000022888184,
+      5.685200214385986,
+      2.5999999046325684
+    ]
+  ],
+  "dimensions_W_D_H": [
+    7.36269998550415,
+    5.609999895095825,
+    5.685200214385986
+  ],
+  "triangles": 6389,
+  "materials": 22,
+  "sampler": "NEAREST",
+  "front": "-Z",
+  "up": "Y",
+  "front_source_scale_m_per_px": 0.0061,
+  "godot_tested": false,
+  "side": "left elevation used for both gable ends; right-labelled elevation used for rear",
+  "ground_props": false
+}

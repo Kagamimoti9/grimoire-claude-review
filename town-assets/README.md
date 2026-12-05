@@ -25,3 +25,4 @@
 - 民家のiPhone白飛び問題は切り分け中（walk版ビルド参照）。
 
 - houses/item_shop_artfit_v1/ — 道具屋 (ChatGPT artfit, 2026-12-06): GLB 5,072 tris, 28 textures, 法線なし（Godot生成）。約8.0×6.0×5.9m。正面=売り場カウンター＋日よけ＋壺看板＋塔。Muse検品済み（正面・側面レンダ確認）
+- houses/bakery_artfit_v1/ — パン屋 (ChatGPT artfit, 2026-12-06): GLB 6,389 tris, 22 textures, 法線なし。赤瓦＋パンの看板＋店頭パン棚＋赤白日よけ。Muse検品済み（正面・側面レンダ確認）
