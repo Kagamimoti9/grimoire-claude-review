@@ -27,3 +27,4 @@
 - houses/item_shop_artfit_v1/ — 道具屋 (ChatGPT artfit, 2026-12-06): GLB 5,072 tris, 28 textures, 法線なし（Godot生成）。約8.0×6.0×5.9m。正面=売り場カウンター＋日よけ＋壺看板＋塔。Muse検品済み（正面・側面レンダ確認）
 - houses/bakery_artfit_v1/ — パン屋 (ChatGPT artfit, 2026-12-06): GLB 6,389 tris, 22 textures, 法線なし。赤瓦＋パンの看板＋店頭パン棚＋赤白日よけ。Muse検品済み（正面・側面レンダ確認）
 - houses/magic_lab_artfit_v1/ — 魔法研究工房 (ChatGPT artfit, 2026-12-06): GLB 10,378 tris, 43 textures, 法線なし。約9.6×6.9×6.9m。紫屋根＋星のバラ窓＋塔＋温室棟。Muse検品済み（正面・側面レンダ確認）
+- 2d_assets/chapter1_work_v1/ — 第1章素材一式（ChatGPT Work / Astra軽、2026-12-06）: キャラ絵5・キャラドット5（各24コマ）・モンスター8種（各16コマ）・UIアトラス12部品。Director承認済み。注意：エルナ顔グラとノア絵はドットに合わせて描き直し中（ドットが正）。背景は透過未処理（まだら背景のためマッティング処理が必要）
