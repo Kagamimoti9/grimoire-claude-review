@@ -1,0 +1,83 @@
+{
+  "bounds": [
+    [
+      -13.991999626159668,
+      0.0,
+      -7.150000095367432
+    ],
+    [
+      13.991999626159668,
+      13.358499526977539,
+      5.2812981605529785
+    ]
+  ],
+  "dimensions_W_D_H": [
+    27.983999252319336,
+    12.43129825592041,
+    13.358499526977539
+  ],
+  "triangles": 42566,
+  "materials": 32,
+  "embedded_images": 32,
+  "all_images_embedded": true,
+  "bytes": 5225772,
+  "sampler": {
+    "magFilter": 9728,
+    "minFilter": 9728,
+    "wrapS": 33071,
+    "wrapT": 33071
+  },
+  "front": "-Z",
+  "up": "Y",
+  "reloaded": true,
+  "godot_tested": false,
+  "ground_props": false,
+  "embedded_texture_pixel_match": {
+    "stone": true,
+    "front_l": true,
+    "front_r": true,
+    "rear_l": true,
+    "rear_r": true,
+    "left_wall": true,
+    "right_wall": true,
+    "roof_under": true,
+    "wood": true,
+    "tile": true,
+    "ridge_tile": true,
+    "gold": true,
+    "eave": true,
+    "front_end_r": true,
+    "rear_end_l": true,
+    "front_end_l": true,
+    "rear_end_r": true,
+    "central_front": true,
+    "central_rear": true,
+    "column": true,
+    "tower_front": true,
+    "tower_rear": true,
+    "tower_cornice": true,
+    "turret_front": true,
+    "turret_rear": true,
+    "turret_cornice": true,
+    "step_face": true,
+    "step_top": true,
+    "cheek": true,
+    "dormer": true,
+    "dormer_rear": true,
+    "parapet": true
+  },
+  "all_embedded_textures_match_source": true,
+  "preview_renderer": "VTK offscreen; reloaded GLB geometry and UVs, original PNGs verified pixel-identical to embedded textures",
+  "preview_views": [
+    "front yaw 0 pitch 5 degrees",
+    "left oblique",
+    "right oblique",
+    "rear oblique"
+  ],
+  "door_leaf_height_estimate_m": 2.08,
+  "collision_tested": false,
+  "interior_modeled": false,
+  "source_side_views": "one two-view sheet, split into two images",
+  "rear_towers_roof_height_adjustment_m": -0.57,
+  "sha256": "cf08ba9e877e5cb2f5a6ead4aeb596077b6117312094b2df716f0835ce57854e"
+}
