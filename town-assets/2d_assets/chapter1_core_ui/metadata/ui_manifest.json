@@ -1,0 +1,915 @@
+{
+  "base_resolution": [
+    1280,
+    720
+  ],
+  "format": "RGBA8 PNG",
+  "sheet": "Horizontal, row major. Regions use pixel coordinates. 9-slice margins use left/top/right/bottom pixels per cell.",
+  "palette": [
+    "#30223E",
+    "#17131F",
+    "#C2A36A",
+    "#F2E3C6"
+  ],
+  "atlas_source": "ui_atlas.webp",
+  "source_rects_xyxy": {
+    "badge": [
+      742,
+      92,
+      1143,
+      232
+    ],
+    "bar": [
+      1030,
+      530,
+      1530,
+      658
+    ],
+    "panel": [
+      12,
+      6,
+      721,
+      308
+    ],
+    "normal": [
+      29,
+      357,
+      488,
+      493
+    ],
+    "pressed": [
+      1048,
+      357,
+      1507,
+      493
+    ],
+    "slot": [
+      782,
+      690,
+      1075,
+      972
+    ]
+  },
+  "items": {
+    "B01": {
+      "name": "ダメージ数字",
+      "status": "Godot対象",
+      "implementation": "Label + LabelSettings。太字セリフ、羊皮紙色、暗紫の縁取り。",
+      "glyphs": "0123456789+-",
+      "layout_cell": [
+        128,
+        128
+      ],
+      "priority": "P0"
+    },
+    "B02": {
+      "name": "ヒットスパーク",
+      "status": "新規",
+      "loop": false,
+      "fps": 16,
+      "path": "battle/B02.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 8,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P0"
+    },
+    "B03": {
+      "name": "強打スパーク",
+      "status": "新規",
+      "loop": false,
+      "fps": 16,
+      "path": "battle/B03.png",
+      "cell": [
+        256,
+        256
+      ],
+      "count": 8,
+      "origin_px": [
+        128,
+        128
+      ],
+      "priority": "P1"
+    },
+    "B04": {
+      "name": "斬撃・風切り",
+      "status": "新規",
+      "loop": false,
+      "fps": 16,
+      "path": "battle/B04.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 6,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P1"
+    },
+    "B05": {
+      "name": "敵HP枠",
+      "status": "流用",
+      "source": "bar",
+      "fill_rect_xywh": [
+        127,
+        26,
+        343,
+        15
+      ],
+      "path": "battle/B05.png",
+      "cell": [
+        512,
+        64
+      ],
+      "count": 2,
+      "origin_px": [
+        256,
+        32
+      ],
+      "order": [
+        "通常",
+        "ボス"
+      ],
+      "priority": "P0"
+    },
+    "B06": {
+      "name": "ターン表示",
+      "status": "流用",
+      "source": "badge",
+      "nine_patch_ltrb": [
+        48,
+        33,
+        48,
+        16
+      ],
+      "path": "battle/B06.png",
+      "cell": [
+        256,
+        80
+      ],
+      "count": 1,
+      "origin_px": [
+        128,
+        40
+      ],
+      "plate": "battle/B06_plate.png",
+      "crest": "battle/B06_crest.png",
+      "resize_note": "plateを9スライス、crestを元寸法で上中央に重ねる。等倍ではpathを使用。",
+      "priority": "P0"
+    },
+    "B07": {
+      "name": "選択中マーカー",
+      "status": "新規",
+      "loop": true,
+      "fps": 8,
+      "path": "battle/B07.png",
+      "cell": [
+        64,
+        64
+      ],
+      "count": 4,
+      "origin_px": [
+        32,
+        32
+      ],
+      "priority": "P0"
+    },
+    "B08": {
+      "name": "行動・予兆",
+      "status": "新規",
+      "path": "battle/B08.png",
+      "cell": [
+        64,
+        64
+      ],
+      "count": 4,
+      "origin_px": [
+        32,
+        32
+      ],
+      "order": [
+        "攻撃",
+        "防御",
+        "加速",
+        "詠唱"
+      ],
+      "priority": "P1"
+    },
+    "N01": {
+      "name": "初期属性紋章",
+      "status": "新規",
+      "path": "story/N01.png",
+      "cell": [
+        256,
+        256
+      ],
+      "count": 3,
+      "origin_px": [
+        128,
+        128
+      ],
+      "order": [
+        "炎",
+        "氷",
+        "雷"
+      ],
+      "priority": "P0"
+    },
+    "N02": {
+      "name": "属性カード",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "path": "story/N02.png",
+      "cell": [
+        384,
+        512
+      ],
+      "count": 3,
+      "origin_px": [
+        192,
+        256
+      ],
+      "order": [
+        "通常",
+        "選択",
+        "無効"
+      ],
+      "priority": "P1"
+    },
+    "N03": {
+      "name": "魔導師資格証",
+      "status": "新規",
+      "safe_text_xywh": [
+        112,
+        187,
+        800,
+        456
+      ],
+      "nine_patch_ltrb": [
+        112,
+        180,
+        112,
+        104
+      ],
+      "path": "story/N03.png",
+      "cell": [
+        1024,
+        768
+      ],
+      "count": 1,
+      "origin_px": [
+        512,
+        384
+      ],
+      "priority": "P1"
+    },
+    "N04": {
+      "name": "記念写真フレーム",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        125,
+        80,
+        125,
+        80
+      ],
+      "path": "story/N04.png",
+      "cell": [
+        1280,
+        720
+      ],
+      "count": 1,
+      "origin_px": [
+        640,
+        360
+      ],
+      "priority": "P1"
+    },
+    "N05": {
+      "name": "旅立ち先カード",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "path": "story/N05.png",
+      "cell": [
+        512,
+        320
+      ],
+      "count": 1,
+      "origin_px": [
+        256,
+        160
+      ],
+      "priority": "P1"
+    },
+    "R01": {
+      "name": "リザルト見出し",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        353,
+        67,
+        353,
+        67
+      ],
+      "path": "result/R01.png",
+      "cell": [
+        768,
+        192
+      ],
+      "count": 1,
+      "origin_px": [
+        384,
+        96
+      ],
+      "priority": "P0"
+    },
+    "R02": {
+      "name": "リザルトパネル",
+      "status": "流用",
+      "source": "panel",
+      "nine_patch_ltrb": [
+        82,
+        95,
+        82,
+        50
+      ],
+      "path": "result/R02.png",
+      "cell": [
+        768,
+        768
+      ],
+      "count": 1,
+      "origin_px": [
+        384,
+        384
+      ],
+      "plate": "result/R02_plate.png",
+      "crest": "result/R02_crest.png",
+      "resize_note": "plateを9スライス、crestを元寸法で上中央に重ねる。等倍ではpathを使用。",
+      "priority": "P0"
+    },
+    "R03": {
+      "name": "戦利品枠",
+      "status": "流用",
+      "source": "slot",
+      "nine_patch_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "path": "result/R03.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 3,
+      "origin_px": [
+        64,
+        64
+      ],
+      "order": [
+        "通常",
+        "希少",
+        "古代"
+      ],
+      "priority": "P1"
+    },
+    "R04": {
+      "name": "報酬獲得",
+      "status": "新規",
+      "loop": false,
+      "fps": 16,
+      "path": "result/R04.png",
+      "cell": [
+        256,
+        256
+      ],
+      "count": 12,
+      "origin_px": [
+        128,
+        128
+      ],
+      "priority": "P0"
+    },
+    "R05": {
+      "name": "敗北装飾",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        235,
+        89,
+        235,
+        89
+      ],
+      "path": "result/R05.png",
+      "cell": [
+        512,
+        256
+      ],
+      "count": 1,
+      "origin_px": [
+        256,
+        128
+      ],
+      "priority": "P1"
+    },
+    "S01": {
+      "name": "共通暗色パネル",
+      "status": "流用",
+      "source": "slot",
+      "nine_patch_ltrb": [
+        42,
+        42,
+        42,
+        42
+      ],
+      "path": "system/S01.png",
+      "cell": [
+        512,
+        512
+      ],
+      "count": 1,
+      "origin_px": [
+        256,
+        256
+      ],
+      "priority": "P0"
+    },
+    "S02": {
+      "name": "メニュー",
+      "status": "新規",
+      "path": "system/S02.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 16,
+      "origin_px": [
+        64,
+        64
+      ],
+      "order": [
+        "魔法",
+        "錬成",
+        "編成",
+        "所持品",
+        "人物",
+        "地図",
+        "記録",
+        "設定",
+        "戦闘",
+        "防具",
+        "移動",
+        "水晶",
+        "宝箱",
+        "施設",
+        "回復",
+        "鍵"
+      ],
+      "priority": "P0"
+    },
+    "S03": {
+      "name": "タブ",
+      "status": "流用",
+      "source": "normal / pressed",
+      "nine_patch_ltrb": [
+        48,
+        24,
+        48,
+        24
+      ],
+      "path": "system/S03.png",
+      "cell": [
+        192,
+        80
+      ],
+      "count": 4,
+      "origin_px": [
+        96,
+        40
+      ],
+      "order": [
+        "通常",
+        "選択",
+        "押下",
+        "無効"
+      ],
+      "priority": "P0"
+    },
+    "S04": {
+      "name": "リスト項目",
+      "status": "流用",
+      "source": "normal / pressed",
+      "nine_patch_ltrb": [
+        54,
+        24,
+        54,
+        24
+      ],
+      "path": "system/S04.png",
+      "cell": [
+        512,
+        96
+      ],
+      "count": 3,
+      "origin_px": [
+        256,
+        48
+      ],
+      "order": [
+        "通常",
+        "選択",
+        "押下"
+      ],
+      "priority": "P0"
+    },
+    "S05": {
+      "name": "スロット枠",
+      "status": "流用",
+      "source": "slot",
+      "nine_patch_ltrb": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "path": "system/S05.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 4,
+      "origin_px": [
+        64,
+        64
+      ],
+      "order": [
+        "空",
+        "選択",
+        "装備中",
+        "ロック"
+      ],
+      "priority": "P0"
+    },
+    "S06": {
+      "name": "セーブスロット",
+      "status": "流用",
+      "source": "normal / pressed",
+      "nine_patch_ltrb": [
+        54,
+        24,
+        54,
+        24
+      ],
+      "path": "system/S06.png",
+      "cell": [
+        768,
+        128
+      ],
+      "count": 3,
+      "origin_px": [
+        384,
+        64
+      ],
+      "order": [
+        "通常",
+        "選択",
+        "押下"
+      ],
+      "priority": "P0"
+    },
+    "S07": {
+      "name": "設定コントロール",
+      "status": "Godot対象",
+      "implementation": "HSlider（金色の充填4px、直径24pxのつまみ）、CheckButton（56×32）、CheckBox（32角）。テーマに通常・無効・フォーカス色を指定。",
+      "priority": "P0"
+    },
+    "S08": {
+      "name": "情報・操作",
+      "status": "新規",
+      "path": "system/S08.png",
+      "cell": [
+        64,
+        64
+      ],
+      "count": 12,
+      "origin_px": [
+        32,
+        32
+      ],
+      "order": [
+        "戻る",
+        "閉じる",
+        "前ページ",
+        "次ページ",
+        "鍵",
+        "ヘルプ",
+        "並べ替え",
+        "確定",
+        "展開",
+        "折畳",
+        "検索",
+        "記録"
+      ],
+      "priority": "P0"
+    },
+    "S09": {
+      "name": "区切り・見出し",
+      "status": "Godot対象",
+      "implementation": "HSeparator 1px 金色、不透明度0.65。中央に8×8の金菱形、左右に4×4の菱形。",
+      "priority": "P1"
+    },
+    "T01": {
+      "name": "戦闘突入マスク",
+      "status": "新規",
+      "usage": "Rを閾値0→1で比較。全域がデータのため不透明。",
+      "path": "transition/T01.png",
+      "cell": [
+        512,
+        512
+      ],
+      "count": 1,
+      "origin_px": [
+        256,
+        256
+      ],
+      "priority": "P1"
+    },
+    "T02": {
+      "name": "ボス登場",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        471,
+        89,
+        471,
+        89
+      ],
+      "path": "transition/T02.png",
+      "cell": [
+        1024,
+        256
+      ],
+      "count": 1,
+      "origin_px": [
+        512,
+        128
+      ],
+      "priority": "P1"
+    },
+    "T03": {
+      "name": "章・地域名",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        471,
+        89,
+        471,
+        89
+      ],
+      "path": "transition/T03.png",
+      "cell": [
+        1024,
+        256
+      ],
+      "count": 1,
+      "origin_px": [
+        512,
+        128
+      ],
+      "priority": "P1"
+    },
+    "T04": {
+      "name": "ローディング紋章",
+      "status": "流用",
+      "source": "X06",
+      "animation": "TextureRectを2秒で一回転。",
+      "path": "transition/T04.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 1,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P2"
+    },
+    "X01": {
+      "name": "スティック台座",
+      "status": "Godot対象",
+      "implementation": "半径112、暗紫の円を不透明度0.27で塗り、金の外周2pxと半径96の内周1pxを描画。",
+      "layout_cell": [
+        256,
+        256
+      ],
+      "priority": "P0"
+    },
+    "X02": {
+      "name": "つまみ",
+      "status": "Godot対象",
+      "implementation": "半径49の暗紫円、半径46の金縁2px、中心に半径36の淡金の半透明円。",
+      "layout_cell": [
+        128,
+        128
+      ],
+      "priority": "P0"
+    },
+    "X03": {
+      "name": "発光リング",
+      "status": "Godot対象",
+      "implementation": "半径110・114・118の同心円。線幅は4・3・2、金色、不透明度0.60・0.30・0.15。",
+      "layout_cell": [
+        256,
+        256
+      ],
+      "priority": "P1"
+    },
+    "X04": {
+      "name": "ミニマップ枠",
+      "status": "新規",
+      "nine_patch_ltrb": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "path": "exploration/X04.png",
+      "cell": [
+        256,
+        256
+      ],
+      "count": 1,
+      "origin_px": [
+        128,
+        128
+      ],
+      "priority": "P0"
+    },
+    "X05": {
+      "name": "地図マーカー",
+      "status": "新規",
+      "path": "exploration/X05.png",
+      "cell": [
+        64,
+        64
+      ],
+      "count": 16,
+      "origin_px": [
+        32,
+        32
+      ],
+      "order": [
+        "主人公",
+        "出口",
+        "目標",
+        "NPC",
+        "宝箱",
+        "施設",
+        "回復",
+        "錬成",
+        "鍵",
+        "調査",
+        "階段",
+        "分岐",
+        "祠",
+        "休憩",
+        "魔法",
+        "古文書"
+      ],
+      "priority": "P0"
+    },
+    "X06": {
+      "name": "方位マーカー",
+      "status": "新規",
+      "path": "exploration/X06.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 1,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P1"
+    },
+    "X07": {
+      "name": "目的地ラベル",
+      "status": "流用",
+      "source": "badge",
+      "nine_patch_ltrb": [
+        85,
+        48,
+        85,
+        23
+      ],
+      "path": "exploration/X07.png",
+      "cell": [
+        512,
+        128
+      ],
+      "count": 1,
+      "origin_px": [
+        256,
+        64
+      ],
+      "plate": "exploration/X07_plate.png",
+      "crest": "exploration/X07_crest.png",
+      "resize_note": "plateを9スライス、crestを元寸法で上中央に重ねる。等倍ではpathを使用。",
+      "priority": "P0"
+    },
+    "X08": {
+      "name": "アクションボタン",
+      "status": "新規",
+      "path": "exploration/X08.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 4,
+      "origin_px": [
+        64,
+        64
+      ],
+      "order": [
+        "通常",
+        "押下",
+        "発光",
+        "無効"
+      ],
+      "priority": "P0"
+    },
+    "X09": {
+      "name": "フィールド操作",
+      "status": "新規",
+      "path": "exploration/X09.png",
+      "cell": [
+        64,
+        64
+      ],
+      "count": 6,
+      "origin_px": [
+        32,
+        32
+      ],
+      "order": [
+        "調べる",
+        "話す",
+        "拾う",
+        "開く",
+        "入る",
+        "魔法"
+      ],
+      "priority": "P0"
+    },
+    "X10": {
+      "name": "調査地点",
+      "status": "新規",
+      "loop": true,
+      "fps": 8,
+      "path": "exploration/X10.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 8,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P1"
+    },
+    "X11": {
+      "name": "目的地誘導",
+      "status": "新規",
+      "loop": true,
+      "fps": 8,
+      "path": "exploration/X11.png",
+      "cell": [
+        128,
+        128
+      ],
+      "count": 8,
+      "origin_px": [
+        64,
+        64
+      ],
+      "priority": "P1"
+    }
+  }
+}

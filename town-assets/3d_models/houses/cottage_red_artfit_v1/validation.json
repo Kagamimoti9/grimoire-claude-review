@@ -1,0 +1,29 @@
+{
+  "bounds": [
+    [
+      -3.433799982070923,
+      0.0,
+      -3.0399999618530273
+    ],
+    [
+      3.5281999111175537,
+      5.935400009155273,
+      2.674999952316284
+    ]
+  ],
+  "dimensions_W_D_H": [
+    6.961999893188477,
+    5.7149999141693115,
+    5.935400009155273
+  ],
+  "triangles": 13877,
+  "materials": 27,
+  "sampler": "NEAREST",
+  "front": "-Z",
+  "up": "Y",
+  "godot_tested": false,
+  "embedded_images": 27,
+  "embedded_all": true,
+  "glb_bytes": 1307156,
+  "preview_renderer": "VTK offscreen, loaded GLB geometry and matching PNGs"
+}
