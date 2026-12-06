@@ -1,0 +1,302 @@
+{
+  "fountain_armillary.glb": {
+    "bounds": [
+      [
+        -0.7170000076293945,
+        0.0,
+        -0.5932430028915405
+      ],
+      [
+        0.7170000076293945,
+        2.390000104904175,
+        0.5932430028915405
+      ]
+    ],
+    "size_m": [
+      1.434000015258789,
+      2.390000104904175,
+      1.186486005783081
+    ],
+    "triangles": 1600,
+    "bytes": 89804,
+    "embedded_images": 3,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_assembled_v1.glb": {
+    "bounds": [
+      [
+        -2.9388420581817627,
+        0.0,
+        -2.9388420581817627
+      ],
+      [
+        2.9388420581817627,
+        4.550000190734863,
+        2.9388420581817627
+      ]
+    ],
+    "size_m": [
+      5.877684116363525,
+      4.550000190734863,
+      5.877684116363525
+    ],
+    "triangles": 3464,
+    "bytes": 410860,
+    "embedded_images": 17,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_basin_octagon.glb": {
+    "bounds": [
+      [
+        -2.9388420581817627,
+        0.0,
+        -2.9388420581817627
+      ],
+      [
+        2.9388420581817627,
+        1.0499999523162842,
+        2.9388420581817627
+      ]
+    ],
+    "size_m": [
+      5.877684116363525,
+      1.0499999523162842,
+      5.877684116363525
+    ],
+    "triangles": 872,
+    "bytes": 92756,
+    "embedded_images": 6,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_body_v1.glb": {
+    "bounds": [
+      [
+        -2.9388420581817627,
+        0.0,
+        -2.9388420581817627
+      ],
+      [
+        2.9388420581817627,
+        4.550000190734863,
+        2.9388420581817627
+      ]
+    ],
+    "size_m": [
+      5.877684116363525,
+      4.550000190734863,
+      5.877684116363525
+    ],
+    "triangles": 3336,
+    "bytes": 240472,
+    "embedded_images": 12,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_geometry_v1.glb": {
+    "bounds": [
+      [
+        -2.9388420581817627,
+        0.0,
+        -2.9388420581817627
+      ],
+      [
+        2.9388420581817627,
+        4.550000190734863,
+        2.9388420581817627
+      ]
+    ],
+    "size_m": [
+      5.877684116363525,
+      4.550000190734863,
+      5.877684116363525
+    ],
+    "triangles": 3336,
+    "bytes": 126800,
+    "embedded_images": 0,
+    "texture_pixels_match": null,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_middle_bowl.glb": {
+    "bounds": [
+      [
+        -1.4661999940872192,
+        0.0,
+        -1.4661999940872192
+      ],
+      [
+        1.4661999940872192,
+        0.41999998688697815,
+        1.4661999940872192
+      ]
+    ],
+    "size_m": [
+      2.9323999881744385,
+      0.41999998688697815,
+      2.9323999881744385
+    ],
+    "triangles": 304,
+    "bytes": 58164,
+    "embedded_images": 7,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_middle_column.glb": {
+    "bounds": [
+      [
+        -0.49150392413139343,
+        0.0,
+        -0.49150392413139343
+      ],
+      [
+        0.49150392413139343,
+        1.0399999618530273,
+        0.49150392413139343
+      ]
+    ],
+    "size_m": [
+      0.9830078482627869,
+      1.0399999618530273,
+      0.9830078482627869
+    ],
+    "triangles": 128,
+    "bytes": 31104,
+    "embedded_images": 4,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_stone_v1.glb": {
+    "bounds": [
+      [
+        -2.9388420581817627,
+        0.0,
+        -2.9388420581817627
+      ],
+      [
+        2.9388420581817627,
+        2.299999952316284,
+        2.9388420581817627
+      ]
+    ],
+    "size_m": [
+      5.877684116363525,
+      2.299999952316284,
+      5.877684116363525
+    ],
+    "triangles": 1736,
+    "bytes": 151040,
+    "embedded_images": 9,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_upper_bowl.glb": {
+    "bounds": [
+      [
+        -0.9467999935150146,
+        0.0,
+        -0.9467999935150146
+      ],
+      [
+        0.9467999935150146,
+        0.33000001311302185,
+        0.9467999935150146
+      ]
+    ],
+    "size_m": [
+      1.8935999870300293,
+      0.33000001311302185,
+      1.8935999870300293
+    ],
+    "triangles": 304,
+    "bytes": 58168,
+    "embedded_images": 7,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_upper_column.glb": {
+    "bounds": [
+      [
+        -0.37509509921073914,
+        0.0,
+        -0.37509509921073914
+      ],
+      [
+        0.37509509921073914,
+        0.6200000047683716,
+        0.37509509921073914
+      ]
+    ],
+    "size_m": [
+      0.7501901984214783,
+      0.6200000047683716,
+      0.7501901984214783
+    ],
+    "triangles": 128,
+    "bytes": 31132,
+    "embedded_images": 4,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_water_surfaces.glb": {
+    "bounds": [
+      [
+        -2.281982421875,
+        0.5899999737739563,
+        -2.281982421875
+      ],
+      [
+        2.281982421875,
+        2.25,
+        2.281982421875
+      ]
+    ],
+    "size_m": [
+      4.56396484375,
+      1.6600000262260437,
+      4.56396484375
+    ],
+    "triangles": 72,
+    "bytes": 72180,
+    "embedded_images": 2,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_waterfalls_fx.glb": {
+    "bounds": [
+      [
+        -1.6251477003097534,
+        0.5899999737739563,
+        -1.6251477003097534
+      ],
+      [
+        1.6251477003097534,
+        2.299999952316284,
+        1.6251477003097534
+      ]
+    ],
+    "size_m": [
+      3.250295400619507,
+      1.7099999785423279,
+      3.250295400619507
+    ],
+    "triangles": 56,
+    "bytes": 99208,
+    "embedded_images": 3,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true
+  }
+}
