@@ -1,0 +1,171 @@
+{
+  "pack_id": "rievel_props_pack_v1",
+  "prop_count": 8,
+  "alpha_verified": true,
+  "glb_format": "glTF 2.0 (Y-up, -Z front, NEAREST 9728, alphaMode MASK)",
+  "props": {
+    "rievel_star_banner": {
+      "note": "街門・中央広場・闘技場用の紫紺＆金星紋章バナー",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 3.6,
+      "png": {
+        "width_px": 314,
+        "height_px": 923,
+        "transparent_ratio": 0.5797,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.225,
+        "height_m": 3.6,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 308508
+      }
+    },
+    "rievel_market_stall": {
+      "note": "市場エリア用の赤白ストライプ日除け屋台",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 3.1,
+      "png": {
+        "width_px": 779,
+        "height_px": 716,
+        "transparent_ratio": 0.3064,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 3.373,
+        "height_m": 3.1,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 743976
+      }
+    },
+    "rievel_astrolabe_fountain": {
+      "note": "中央広場ランドマークの天球儀・魔法噴水",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 5.8,
+      "png": {
+        "width_px": 925,
+        "height_px": 849,
+        "transparent_ratio": 0.417,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 6.319,
+        "height_m": 5.8,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 1086576
+      }
+    },
+    "rievel_tree_green": {
+      "note": "陽光のライムグリーン広葉樹",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 5.4,
+      "png": {
+        "width_px": 826,
+        "height_px": 842,
+        "transparent_ratio": 0.4605,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 5.297,
+        "height_m": 5.4,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 791516
+      }
+    },
+    "rievel_tree_sakura": {
+      "note": "街並み・水辺用のピンクの花木（魔法桜）",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 5.2,
+      "png": {
+        "width_px": 877,
+        "height_px": 806,
+        "transparent_ratio": 0.4841,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 5.658,
+        "height_m": 5.2,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 820308
+      }
+    },
+    "rievel_flower_planter": {
+      "note": "広場・階段脇用の明るい石枠カラフル花壇",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 0.85,
+      "png": {
+        "width_px": 697,
+        "height_px": 534,
+        "transparent_ratio": 0.3553,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.109,
+        "height_m": 0.85,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 473388
+      }
+    },
+    "rievel_merchant_cart": {
+      "note": "市場・パン屋前用の商品籠＆麻袋積み荷車",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.65,
+      "png": {
+        "width_px": 826,
+        "height_px": 662,
+        "transparent_ratio": 0.3874,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 2.059,
+        "height_m": 1.65,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 692308
+      }
+    },
+    "rievel_street_lamp": {
+      "note": "石橋・街道用の明るい台座＆暖色街灯",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 3.4,
+      "png": {
+        "width_px": 246,
+        "height_px": 883,
+        "transparent_ratio": 0.5633,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 0.947,
+        "height_m": 3.4,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 257784
+      }
+    }
+  },
+  "unverified": [
+    "Godot Engine runtime import & billboard/Y-sort check (Godot not installed in sandbox)"
+  ]
+}
