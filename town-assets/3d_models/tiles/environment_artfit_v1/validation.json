@@ -1,0 +1,709 @@
+{
+  "models": {
+    "balustrade_corner_inner_2m.glb": {
+      "dimensions_m": [
+        2.004,
+        0.88,
+        2.004
+      ],
+      "bounds_m": [
+        [
+          -1.002,
+          0.0,
+          -1.002
+        ],
+        [
+          1.002,
+          0.88,
+          1.002
+        ]
+      ],
+      "triangles": 228,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 36300,
+      "reloaded": true,
+      "nearest": true
+    },
+    "balustrade_corner_outer_2m.glb": {
+      "dimensions_m": [
+        2.004,
+        0.88,
+        2.004
+      ],
+      "bounds_m": [
+        [
+          -1.002,
+          0.0,
+          -1.002
+        ],
+        [
+          1.002,
+          0.88,
+          1.002
+        ]
+      ],
+      "triangles": 228,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 36300,
+      "reloaded": true,
+      "nearest": true
+    },
+    "balustrade_end_post.glb": {
+      "dimensions_m": [
+        0.384,
+        0.88,
+        0.384
+      ],
+      "bounds_m": [
+        [
+          -0.192,
+          0.0,
+          -0.192
+        ],
+        [
+          0.192,
+          0.88,
+          0.192
+        ]
+      ],
+      "triangles": 36,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 18540,
+      "reloaded": true,
+      "nearest": true
+    },
+    "balustrade_straight_2m.glb": {
+      "dimensions_m": [
+        2.004,
+        0.88,
+        0.384
+      ],
+      "bounds_m": [
+        [
+          -1.002,
+          0.0,
+          -0.192
+        ],
+        [
+          1.002,
+          0.88,
+          0.192
+        ]
+      ],
+      "triangles": 132,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 31052,
+      "reloaded": true,
+      "nearest": true
+    },
+    "canal_demo.glb": {
+      "dimensions_m": [
+        12.0,
+        2.86,
+        10.0
+      ],
+      "bounds_m": [
+        [
+          -6.0,
+          0.0,
+          -5.0
+        ],
+        [
+          6.0,
+          2.86,
+          5.0
+        ]
+      ],
+      "triangles": 2368,
+      "textures": 12,
+      "embedded_match": true,
+      "bytes": 262704,
+      "reloaded": true,
+      "nearest": true
+    },
+    "canal_quay_h200_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.5
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.25
+        ],
+        [
+          1.0,
+          2.0,
+          0.25
+        ]
+      ],
+      "triangles": 156,
+      "textures": 8,
+      "embedded_match": true,
+      "bytes": 73520,
+      "reloaded": true,
+      "nearest": true
+    },
+    "decorative_flower_post.glb": {
+      "dimensions_m": [
+        0.57,
+        1.62,
+        0.57
+      ],
+      "bounds_m": [
+        [
+          -0.285,
+          0.0,
+          -0.285
+        ],
+        [
+          0.285,
+          1.62,
+          0.285
+        ]
+      ],
+      "triangles": 40,
+      "textures": 5,
+      "embedded_match": true,
+      "bytes": 29356,
+      "reloaded": true,
+      "nearest": true
+    },
+    "decorative_lantern_post.glb": {
+      "dimensions_m": [
+        0.456,
+        1.92,
+        0.456
+      ],
+      "bounds_m": [
+        [
+          -0.228,
+          0.0,
+          -0.228
+        ],
+        [
+          0.228,
+          1.92,
+          0.228
+        ]
+      ],
+      "triangles": 40,
+      "textures": 5,
+      "embedded_match": true,
+      "bytes": 29264,
+      "reloaded": true,
+      "nearest": true
+    },
+    "ramp_rise060_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.7,
+        2.4
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.2
+        ],
+        [
+          1.0,
+          0.7,
+          1.2
+        ]
+      ],
+      "triangles": 34,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 59260,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_h050_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.5,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          0.5,
+          0.29
+        ]
+      ],
+      "triangles": 72,
+      "textures": 5,
+      "embedded_match": true,
+      "bytes": 38624,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_h100_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          1.0,
+          0.29
+        ]
+      ],
+      "triangles": 120,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 44020,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_h200_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          2.0,
+          0.29
+        ]
+      ],
+      "triangles": 120,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 44020,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_variant_A_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          1.0,
+          0.29
+        ]
+      ],
+      "triangles": 120,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 44020,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_variant_B_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          1.0,
+          0.29
+        ]
+      ],
+      "triangles": 120,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 44036,
+      "reloaded": true,
+      "nearest": true
+    },
+    "retaining_wall_variant_C_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        0.58
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.29
+        ],
+        [
+          1.0,
+          1.0,
+          0.29
+        ]
+      ],
+      "triangles": 120,
+      "textures": 6,
+      "embedded_match": true,
+      "bytes": 44172,
+      "reloaded": true,
+      "nearest": true
+    },
+    "stairs_1_steps_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.25,
+        0.35
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.175
+        ],
+        [
+          1.0,
+          0.25,
+          0.175
+        ]
+      ],
+      "triangles": 36,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 35448,
+      "reloaded": true,
+      "nearest": true
+    },
+    "stairs_4_steps_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.7,
+        1.4
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -0.7
+        ],
+        [
+          1.0,
+          0.7,
+          0.7
+        ]
+      ],
+      "triangles": 72,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 37340,
+      "reloaded": true,
+      "nearest": true
+    },
+    "stairs_8_steps_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.3,
+        2.8
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.4
+        ],
+        [
+          1.0,
+          1.3,
+          1.4
+        ]
+      ],
+      "triangles": 120,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 39468,
+      "reloaded": true,
+      "nearest": true
+    },
+    "stone_arch_bridge_4x6m.glb": {
+      "dimensions_m": [
+        4.036,
+        2.86,
+        6.096
+      ],
+      "bounds_m": [
+        [
+          -2.018,
+          0.0,
+          -3.048
+        ],
+        [
+          2.018,
+          2.86,
+          3.048
+        ]
+      ],
+      "triangles": 1060,
+      "textures": 9,
+      "embedded_match": true,
+      "bytes": 130272,
+      "reloaded": true,
+      "nearest": true
+    },
+    "stone_bridge_geometry.glb": {
+      "dimensions_m": [
+        4.036,
+        2.86,
+        6.096
+      ],
+      "bounds_m": [
+        [
+          -2.018,
+          0.0,
+          -3.048
+        ],
+        [
+          2.018,
+          2.86,
+          3.048
+        ]
+      ],
+      "triangles": 1060,
+      "textures": 0,
+      "embedded_match": true,
+      "bytes": 41780,
+      "reloaded": true,
+      "nearest": true
+    },
+    "wall_corner_inner_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "triangles": 48,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 49888,
+      "reloaded": true,
+      "nearest": true
+    },
+    "wall_corner_outer_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "triangles": 48,
+      "textures": 4,
+      "embedded_match": true,
+      "bytes": 49888,
+      "reloaded": true,
+      "nearest": true
+    },
+    "wall_curve_45deg.glb": {
+      "dimensions_m": [
+        1.699,
+        1.0,
+        0.637
+      ],
+      "bounds_m": [
+        [
+          -0.85,
+          0.0,
+          -0.25
+        ],
+        [
+          0.85,
+          1.0,
+          0.388
+        ]
+      ],
+      "triangles": 192,
+      "textures": 3,
+      "embedded_match": true,
+      "bytes": 39280,
+      "reloaded": true,
+      "nearest": true
+    },
+    "water_base_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "triangles": 2,
+      "textures": 1,
+      "embedded_match": true,
+      "bytes": 25512,
+      "reloaded": true,
+      "nearest": true
+    },
+    "water_flow_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "triangles": 2,
+      "textures": 1,
+      "embedded_match": true,
+      "bytes": 29336,
+      "reloaded": true,
+      "nearest": true
+    },
+    "water_night_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "triangles": 2,
+      "textures": 1,
+      "embedded_match": true,
+      "bytes": 26896,
+      "reloaded": true,
+      "nearest": true
+    },
+    "water_shallow_2m.glb": {
+      "dimensions_m": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "triangles": 2,
+      "textures": 1,
+      "embedded_match": true,
+      "bytes": 31536,
+      "reloaded": true,
+      "nearest": true
+    },
+    "wood_bridge_2x4m.glb": {
+      "dimensions_m": [
+        2.0,
+        1.113,
+        4.0
+      ],
+      "bounds_m": [
+        [
+          -1.0,
+          0.02,
+          -2.0
+        ],
+        [
+          1.0,
+          1.133,
+          2.0
+        ]
+      ],
+      "triangles": 696,
+      "textures": 5,
+      "embedded_match": true,
+      "bytes": 57700,
+      "reloaded": true,
+      "nearest": true
+    }
+  },
+  "godot_test": false,
+  "water_animation": false,
+  "water_seamless_verified": false,
+  "collision_test": false,
+  "normal_maps": false
+}
