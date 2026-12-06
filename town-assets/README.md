@@ -7,6 +7,8 @@
 - houses/hero_house_v3_2/ — 本編の主人公宅 v3.2（ChatGPT作、2026-12-06納品）。GLB＋顔別テクスチャ一式＋README＋validation.json。Godot描画検証済み。法線なし。
 - houses/cottage_blue_artfit_v1/ — 普通の民家（青瓦）cottage_blue_artfit_v1.glb。庭シーン採用モデル（Director決定 2026-12-06、旧ファサード民家と入替）。法線なし。
 - props/fountain_remake.glb — 噴水リメイク（Work作、2026-12-04）。3D採用判断まで保留中。changes.md 同梱。
+- props/plaza_fountain_artfit_v1/ — 中央広場の大型噴水 v1（2026-12-06納品）。八角水盤＋二段受け皿＋金環紋章。水面 Y=.59/1.52/2.25、落水14箇所。法線なし。
+- props/plaza_fountain_artfit_v3/ — 大型噴水 v3（2026-12-07納品、v1の差替）。石積みUV・縁石・受け皿UV・金環断面を再構築。水面 Y=.63/1.54/2.34、紋章配置 (0,2.28,0)、全体 5.876×4.61m、組立6,112 tris。法線なし（GLBにNORMAL属性なし＝検証JSONの法線記録と実物は不一致、Godot側生成で対応）。街ビルド v1.3 で採用。
 - scenery/surroundings.glb — 庭シーンの周囲（木・丘）。
 - scenery/cottage_reference_refined.glb — 初期コテージ（庭シーン初版）。
 
@@ -33,3 +35,5 @@
 - houses/cottage_green_artfit_v1/ — 民家3（緑瓦バリエーション）cottage_green_artfit_v1.glb。家バリエーションとして保存（Director 2026-12-06）。
 - houses/academy_artfit_v1/ — 養成所 academy_artfit_v1.glb。街の中心施設（Director納品 2026-12-06）。
 - 2d_assets/chapter1_core_ui/ — 根幹UI 42項目（新規25＋流用11＋Godot対象6）。Muse検品済（寸法・透過・セル境界、全36ファイル manifest一致）。
+- trees/trees_rebuild_v1/ — 樹木6種 再制作版（2026-12-07納品、暫定・Director承認前）。oak_sun/street_tree/fir/blossom/oak_dark/sapling。各GLB=幹枝メッシュ（5,528〜8,344 tris）＋樹冠メッシュ（1,728〜3,496 tris）の2メッシュ構成、テクスチャ各2枚埋め込み、**法線あり**（実測でNORMAL属性確認）。幹・枝は立体（A）、樹冠は複数方向の湾曲面に透過ドット調テクスチャ（D面の集合）でカメラ追従ビルボードではない＝v2.0基準のA＋D構成。原点は根元Y=0、寸法は暫定（oak系 約9.6〜9.8m幅×7.4〜7.6m高、fir 6.0×6.7m、street_tree 5.3×6.1m、sapling 3.8×4.1m）。テクスチャは新規プログラム描画（元絵の貼り付けなし）。manifest の tris・寸法は実測一致。衝突形状なし、Godot実機描画は未検証。旧propsパックの単板樹木の置換候補。
+- 2d_assets/flowers_v1/ — 花スプライト10種（2026-12-07納品）。blue/hanging_ivy/hydrangea/lavender/mixed_bed/pink/red/white/wildflower_rocks/yellow。全てRGBA透過PNG（実測：完全透明ピクセル10〜25%、ドット調）。寸法は不揃い（277×220〜653×350）。D区分スプライト。実寸スケール情報なし（配置時に要調整）。

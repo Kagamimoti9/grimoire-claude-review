@@ -1,0 +1,110 @@
+[
+  {
+    "name": "oak_sun",
+    "triangles": 9056,
+    "bounds_m": [
+      [
+        -4.577,
+        0.0,
+        -4.579
+      ],
+      [
+        5.043,
+        7.607,
+        5.569
+      ]
+    ],
+    "bytes": 327488,
+    "reimport": "PASS"
+  },
+  {
+    "name": "street_tree",
+    "triangles": 7256,
+    "bounds_m": [
+      [
+        -2.278,
+        0.0,
+        -2.649
+      ],
+      [
+        2.97,
+        6.142,
+        2.726
+      ]
+    ],
+    "bytes": 263748,
+    "reimport": "PASS"
+  },
+  {
+    "name": "fir",
+    "triangles": 11840,
+    "bounds_m": [
+      [
+        -3.048,
+        0.0,
+        -2.964
+      ],
+      [
+        2.971,
+        6.662,
+        3.055
+      ]
+    ],
+    "bytes": 437188,
+    "reimport": "PASS"
+  },
+  {
+    "name": "blossom",
+    "triangles": 9056,
+    "bounds_m": [
+      [
+        -4.995,
+        0.0,
+        -3.996
+      ],
+      [
+        3.991,
+        6.551,
+        4.905
+      ]
+    ],
+    "bytes": 328068,
+    "reimport": "PASS"
+  },
+  {
+    "name": "oak_dark",
+    "triangles": 9056,
+    "bounds_m": [
+      [
+        -4.652,
+        0.0,
+        -4.835
+      ],
+      [
+        5.191,
+        7.401,
+        5.281
+      ]
+    ],
+    "bytes": 327476,
+    "reimport": "PASS"
+  },
+  {
+    "name": "sapling",
+    "triangles": 7256,
+    "bounds_m": [
+      [
+        -1.663,
+        0.0,
+        -1.923
+      ],
+      [
+        2.126,
+        4.102,
+        1.718
+      ]
+    ],
+    "bytes": 263764,
+    "reimport": "PASS"
+  }
+]
