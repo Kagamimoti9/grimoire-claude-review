@@ -1,0 +1,465 @@
+{
+  "cobble_A_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 88300,
+    "reloaded": true
+  },
+  "cobble_B_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 91256,
+    "reloaded": true
+  },
+  "cobble_C_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 90652,
+    "reloaded": true
+  },
+  "cobble_D_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 89632,
+    "reloaded": true
+  },
+  "cobble_gray_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 87512,
+    "reloaded": true
+  },
+  "cobble_test_12x10m.glb": {
+    "bounds_m": [
+      [
+        -6.0,
+        -0.11999999731779099,
+        -5.0
+      ],
+      [
+        6.0,
+        0.0,
+        5.0
+      ]
+    ],
+    "triangles": 360,
+    "textures": 5,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 353236,
+    "reloaded": true
+  },
+  "curb_corner_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.1599999964237213,
+        1.0
+      ]
+    ],
+    "triangles": 24,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 22984,
+    "reloaded": true
+  },
+  "curb_straight_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.14000000059604645
+      ],
+      [
+        1.0,
+        0.1599999964237213,
+        0.14000000059604645
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 21772,
+    "reloaded": true
+  },
+  "dirt_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 39964,
+    "reloaded": true
+  },
+  "dirt_transition_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 79672,
+    "reloaded": true
+  },
+  "grass_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 42832,
+    "reloaded": true
+  },
+  "grass_transition_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 81484,
+    "reloaded": true
+  },
+  "gray_reference_12x10m.glb": {
+    "bounds_m": [
+      [
+        -6.0,
+        -0.11999999731779099,
+        -5.0
+      ],
+      [
+        6.0,
+        0.0,
+        5.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 2162096,
+    "reloaded": true
+  },
+  "plaza_emblem_2m.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        -0.11999999731779099,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 73188,
+    "reloaded": true
+  },
+  "ramp_2m_rise_060.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.6000000238418579,
+        1.0
+      ]
+    ],
+    "triangles": 8,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 89224,
+    "reloaded": true
+  },
+  "single_step_2m_rise_015.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15000000596046448,
+        0.25
+      ]
+    ],
+    "triangles": 12,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 85064,
+    "reloaded": true
+  },
+  "stairs_2m_rise_060.glb": {
+    "bounds_m": [
+      [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.6000000238418579,
+        1.0
+      ]
+    ],
+    "triangles": 48,
+    "textures": 2,
+    "all_embedded_images_match_png": true,
+    "samplers": [
+      {
+        "magFilter": 9728,
+        "minFilter": 9728,
+        "wrapS": 33071,
+        "wrapT": 33071
+      }
+    ],
+    "bytes": 88608,
+    "reloaded": true
+  },
+  "variant_border_pixels_equal": true,
+  "opposite_edges_equal": true,
+  "godot_runtime_test": false,
+  "transition_autotile_verified": false
+}
