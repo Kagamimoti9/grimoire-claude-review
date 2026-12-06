@@ -1,0 +1,264 @@
+{
+  "models": [
+    {
+      "file": "city_gate_assembled_v1.glb",
+      "dimensions_W_D_H": [
+        20.299999237060547,
+        5.809999942779541,
+        10.380000114440918
+      ],
+      "triangles": 2300,
+      "images": 26,
+      "embedded": true,
+      "bytes": 1997320,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "city_gate_body_v1.glb",
+      "dimensions_W_D_H": [
+        20.299999237060547,
+        5.809999942779541,
+        10.380000114440918
+      ],
+      "triangles": 2052,
+      "images": 24,
+      "embedded": true,
+      "bytes": 1822568,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "city_gate_door_left.glb",
+      "dimensions_W_D_H": [
+        1.9600000381469727,
+        0.18000000715255737,
+        4.381999969482422
+      ],
+      "triangles": 124,
+      "images": 2,
+      "embedded": true,
+      "bytes": 169696,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "city_gate_door_right.glb",
+      "dimensions_W_D_H": [
+        1.9600000381469727,
+        0.18000000715255737,
+        4.381999969482422
+      ],
+      "triangles": 124,
+      "images": 2,
+      "embedded": true,
+      "bytes": 169700,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "city_wall_module_4m.glb",
+      "dimensions_W_D_H": [
+        4.0,
+        2.359999895095825,
+        5.420000076293945
+      ],
+      "triangles": 180,
+      "images": 3,
+      "embedded": true,
+      "bytes": 74716,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "city_gate_geometry_v1.glb",
+      "dimensions_W_D_H": [
+        20.299999237060547,
+        5.809999942779541,
+        10.380000114440918
+      ],
+      "triangles": 2300,
+      "images": 0,
+      "embedded": true,
+      "bytes": 140528,
+      "samplers": [],
+      "reloaded": true
+    }
+  ],
+  "hinges": {
+    "door_left": [
+      -1.96,
+      0,
+      -1.95
+    ],
+    "door_right": [
+      1.96,
+      0,
+      -1.95
+    ]
+  },
+  "passage_width": 3.92,
+  "passage_height": 4.382,
+  "passage_spring_height": 2.632,
+  "front": "-Z",
+  "up": "Y",
+  "wall_module_pitch": 4,
+  "wall_connection_x": [
+    -10,
+    10
+  ],
+  "godot_tested": false,
+  "embedded_texture_check": [
+    {
+      "material": "gate_front",
+      "pixel_match": true
+    },
+    {
+      "material": "gate_rear",
+      "pixel_match": true
+    },
+    {
+      "material": "block",
+      "pixel_match": true
+    },
+    {
+      "material": "stone",
+      "pixel_match": true
+    },
+    {
+      "material": "paving",
+      "pixel_match": true
+    },
+    {
+      "material": "door",
+      "pixel_match": true
+    },
+    {
+      "material": "door_edge",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_front",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_rear",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_base",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_band",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_upper",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_upper_left",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_side_l",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_side_r",
+      "pixel_match": true
+    },
+    {
+      "material": "roof_trim",
+      "pixel_match": true
+    },
+    {
+      "material": "roof_tile",
+      "pixel_match": true
+    },
+    {
+      "material": "gold",
+      "pixel_match": true
+    },
+    {
+      "material": "flag",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_front_l",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_rear_r",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_side_l",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_side_r",
+      "pixel_match": true
+    },
+    {
+      "material": "tower_upper_right",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_front_r",
+      "pixel_match": true
+    },
+    {
+      "material": "annex_rear_l",
+      "pixel_match": true
+    }
+  ],
+  "all_texture_pixels_match": true,
+  "door_rotation_rendered_degrees": {
+    "door_left": 90,
+    "door_right": -90
+  },
+  "preview_renderer": "VTK offscreen; actual GLB reloaded and embedded textures",
+  "passage_clearance_box_triangle_aabb_overlaps": 0,
+  "clearance_box_m": [
+    3.6,
+    2.35,
+    3.88
+  ]
+}
