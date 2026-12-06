@@ -1,0 +1,47 @@
+{
+  "bounds": [
+    [
+      -6.383999824523926,
+      0.0,
+      -4.369999885559082
+    ],
+    [
+      6.383999824523926,
+      10.331999778747559,
+      4.369999885559082
+    ]
+  ],
+  "dimensions_W_D_H": [
+    12.767999649047852,
+    8.739999771118164,
+    10.331999778747559
+  ],
+  "triangles": 20014,
+  "materials": 34,
+  "sampler": "NEAREST",
+  "front": "-Z",
+  "up": "Y",
+  "godot_tested": false,
+  "glb_reload": true,
+  "glb_bytes": 4818116,
+  "textures": 34,
+  "images_embedded": true,
+  "texture_png_matches": true,
+  "degenerate_faces": 0,
+  "sampler_values": [
+    {
+      "magFilter": 9728,
+      "minFilter": 9728,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "rendered_views": [
+    "front_5deg",
+    "preview",
+    "other_side",
+    "rear"
+  ],
+  "renderer": "VTK offscreen; GLB geometry and UV, verified identical source texture PNGs",
+  "collision_tested": false
+}
