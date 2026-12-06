@@ -1,0 +1,314 @@
+{
+  "fountain_armillary.glb": {
+    "bounds": [
+      [
+        -0.7573575973510742,
+        0.0,
+        -0.6455970406532288
+      ],
+      [
+        0.7573575973510742,
+        2.3299999237060547,
+        0.6455970406532288
+      ]
+    ],
+    "size_m": [
+      1.5147151947021484,
+      2.3299999237060547,
+      1.2911940813064575
+    ],
+    "triangles": 3316,
+    "bytes": 189748,
+    "embedded_images": 3,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_assembled_v3.glb": {
+    "bounds": [
+      [
+        -2.938049554824829,
+        0.0,
+        -2.938049554824829
+      ],
+      [
+        2.938049554824829,
+        4.610000133514404,
+        2.938049554824829
+      ]
+    ],
+    "size_m": [
+      5.876099109649658,
+      4.610000133514404,
+      5.876099109649658
+    ],
+    "triangles": 6112,
+    "bytes": 668696,
+    "embedded_images": 20,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_basin_octagon.glb": {
+    "bounds": [
+      [
+        -2.938049554824829,
+        0.0,
+        -2.938049554824829
+      ],
+      [
+        2.938049554824829,
+        1.0,
+        2.938049554824829
+      ]
+    ],
+    "size_m": [
+      5.876099109649658,
+      1.0,
+      5.876099109649658
+    ],
+    "triangles": 1344,
+    "bytes": 211304,
+    "embedded_images": 9,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_body_v3.glb": {
+    "bounds": [
+      [
+        -2.938049554824829,
+        0.0,
+        -2.938049554824829
+      ],
+      [
+        2.938049554824829,
+        4.610000133514404,
+        2.938049554824829
+      ]
+    ],
+    "size_m": [
+      5.876099109649658,
+      4.610000133514404,
+      5.876099109649658
+    ],
+    "triangles": 5892,
+    "bytes": 473124,
+    "embedded_images": 15,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_geometry_v3.glb": {
+    "bounds": [
+      [
+        -2.938049554824829,
+        0.0,
+        -2.938049554824829
+      ],
+      [
+        2.938049554824829,
+        4.610000133514404,
+        2.938049554824829
+      ]
+    ],
+    "size_m": [
+      5.876099109649658,
+      4.610000133514404,
+      5.876099109649658
+    ],
+    "triangles": 5892,
+    "bytes": 210180,
+    "embedded_images": 0,
+    "texture_pixels_match": null,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_middle_bowl.glb": {
+    "bounds": [
+      [
+        -1.4611999988555908,
+        0.0,
+        -1.4611999988555908
+      ],
+      [
+        1.4611999988555908,
+        0.47999998927116394,
+        1.4611999988555908
+      ]
+    ],
+    "size_m": [
+      2.9223999977111816,
+      0.47999998927116394,
+      2.9223999977111816
+    ],
+    "triangles": 528,
+    "bytes": 106356,
+    "embedded_images": 9,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_middle_column.glb": {
+    "bounds": [
+      [
+        -0.5354805588722229,
+        0.0,
+        -0.5354805588722229
+      ],
+      [
+        0.5354805588722229,
+        1.0,
+        0.5354805588722229
+      ]
+    ],
+    "size_m": [
+      1.0709611177444458,
+      1.0,
+      1.0709611177444458
+    ],
+    "triangles": 128,
+    "bytes": 49904,
+    "embedded_images": 4,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_stone_v3.glb": {
+    "bounds": [
+      [
+        -2.938049554824829,
+        0.0,
+        -2.938049554824829
+      ],
+      [
+        2.938049554824829,
+        2.380000114440918,
+        2.938049554824829
+      ]
+    ],
+    "size_m": [
+      5.876099109649658,
+      2.380000114440918,
+      5.876099109649658
+    ],
+    "triangles": 2576,
+    "bytes": 283756,
+    "embedded_images": 12,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_upper_bowl.glb": {
+    "bounds": [
+      [
+        -0.9236000180244446,
+        0.0,
+        -0.9236000180244446
+      ],
+      [
+        0.9236000180244446,
+        0.3799999952316284,
+        0.9236000180244446
+      ]
+    ],
+    "size_m": [
+      1.8472000360488892,
+      0.3799999952316284,
+      1.8472000360488892
+    ],
+    "triangles": 448,
+    "bytes": 102668,
+    "embedded_images": 9,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_upper_column.glb": {
+    "bounds": [
+      [
+        -0.40798521041870117,
+        0.0,
+        -0.40798521041870117
+      ],
+      [
+        0.40798521041870117,
+        0.6399999856948853,
+        0.40798521041870117
+      ]
+    ],
+    "size_m": [
+      0.8159704208374023,
+      0.6399999856948853,
+      0.8159704208374023
+    ],
+    "triangles": 128,
+    "bytes": 49892,
+    "embedded_images": 4,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_water_surfaces.glb": {
+    "bounds": [
+      [
+        -2.2912211418151855,
+        0.6299999952316284,
+        -2.2912211418151855
+      ],
+      [
+        2.2912211418151855,
+        2.3399999141693115,
+        2.2912211418151855
+      ]
+    ],
+    "size_m": [
+      4.582442283630371,
+      1.709999918937683,
+      4.582442283630371
+    ],
+    "triangles": 80,
+    "bytes": 55168,
+    "embedded_images": 2,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  },
+  "fountain_waterfalls_fx.glb": {
+    "bounds": [
+      [
+        -1.741252064704895,
+        0.6299999952316284,
+        -1.741252064704895
+      ],
+      [
+        1.741252064704895,
+        2.380000114440918,
+        1.741252064704895
+      ]
+    ],
+    "size_m": [
+      3.48250412940979,
+      1.7500001192092896,
+      3.48250412940979
+    ],
+    "triangles": 140,
+    "bytes": 141184,
+    "embedded_images": 3,
+    "texture_pixels_match": true,
+    "nearest": true,
+    "reloaded": true,
+    "finite_normals": true
+  }
+}
