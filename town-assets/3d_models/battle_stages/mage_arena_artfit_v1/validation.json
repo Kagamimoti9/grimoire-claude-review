@@ -1,0 +1,228 @@
+{
+  "models": [
+    {
+      "file": "mage_arena_assembled_v1.glb",
+      "dimensions_W_D_H": [
+        30.862154006958008,
+        27.18281078338623,
+        9.220000267028809
+      ],
+      "bounds": [
+        [
+          -15.431077003479004,
+          0.0,
+          -14.75
+        ],
+        [
+          15.431077003479004,
+          9.220000267028809,
+          12.43281078338623
+        ]
+      ],
+      "triangles": 8708,
+      "images": 22,
+      "embedded": true,
+      "bytes": 1659092,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "mage_arena_body_v1.glb",
+      "dimensions_W_D_H": [
+        30.862154006958008,
+        27.18281078338623,
+        8.239999771118164
+      ],
+      "bounds": [
+        [
+          -15.431077003479004,
+          0.0,
+          -14.75
+        ],
+        [
+          15.431077003479004,
+          8.239999771118164,
+          12.43281078338623
+        ]
+      ],
+      "triangles": 8548,
+      "images": 19,
+      "embedded": true,
+      "bytes": 1645812,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "mage_arena_door.glb",
+      "dimensions_W_D_H": [
+        4.84765625,
+        0.13000011444091797,
+        2.900230884552002
+      ],
+      "bounds": [
+        [
+          -2.395312547683716,
+          1.0399999618530273,
+          -12.0
+        ],
+        [
+          2.452343702316284,
+          3.9402308464050293,
+          -11.869999885559082
+        ]
+      ],
+      "triangles": 64,
+      "images": 2,
+      "embedded": true,
+      "bytes": 227068,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "mage_arena_crystals.glb",
+      "dimensions_W_D_H": [
+        22.028696060180664,
+        17.901273727416992,
+        1.630000114440918
+      ],
+      "bounds": [
+        [
+          -11.014348030090332,
+          7.590000152587891,
+          -8.950636863708496
+        ],
+        [
+          11.014348030090332,
+          9.220000267028809,
+          8.950636863708496
+        ]
+      ],
+      "triangles": 96,
+      "images": 3,
+      "embedded": true,
+      "bytes": 8716,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      ],
+      "reloaded": true
+    },
+    {
+      "file": "mage_arena_geometry_v1.glb",
+      "dimensions_W_D_H": [
+        30.862154006958008,
+        27.18281078338623,
+        9.220000267028809
+      ],
+      "bounds": [
+        [
+          -15.431077003479004,
+          0.0,
+          -14.75
+        ],
+        [
+          15.431077003479004,
+          9.220000267028809,
+          12.43281078338623
+        ]
+      ],
+      "triangles": 8708,
+      "images": 0,
+      "embedded": true,
+      "bytes": 498592,
+      "samplers": [],
+      "reloaded": true
+    }
+  ],
+  "front": "-Z",
+  "up": "Y",
+  "crystal_positions": [
+    [
+      10.64195705685754,
+      7.59,
+      -8.520636713297899
+    ],
+    [
+      10.641957056857542,
+      7.59,
+      8.520636713297897
+    ],
+    [
+      -10.641957056857535,
+      7.59,
+      8.520636713297902
+    ],
+    [
+      -10.641957056857542,
+      7.59,
+      -8.520636713297897
+    ]
+  ],
+  "floor_y": 1.04,
+  "godot_tested": false,
+  "open_centre": true,
+  "texture_pixel_match": {
+    "arena_floor": true,
+    "stone": true,
+    "paving": true,
+    "bay_plain": true,
+    "cornice": true,
+    "stone_clean": true,
+    "pier": true,
+    "planter": true,
+    "pier_gold": true,
+    "arch_inside": true,
+    "bay_emblem": true,
+    "bay_flag": true,
+    "seat_tread": true,
+    "seat_riser": true,
+    "gate": true,
+    "gold": true,
+    "masonry": true,
+    "crystal_light": true,
+    "crystal_mid": true,
+    "crystal_dark": true,
+    "cloth": true,
+    "tile": true
+  },
+  "render_method": "VTK offscreen, reloaded GLB meshes, external PNGs verified pixel-identical to embedded textures",
+  "previews": [
+    "interior.png",
+    "front_5deg.png",
+    "entry_open.png",
+    "other_side.png",
+    "preview.png",
+    "rear.png",
+    "top.png"
+  ],
+  "collision_tested": false,
+  "field_dimensions_m": [
+    17,
+    13.8
+  ]
+}
