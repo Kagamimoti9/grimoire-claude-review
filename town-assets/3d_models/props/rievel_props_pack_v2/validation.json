@@ -1,0 +1,331 @@
+{
+  "pack_id": "rievel_props_pack_v2",
+  "prop_count": 16,
+  "alpha_verified": true,
+  "glb_format": "glTF 2.0 (Y-up, -Z front, NEAREST 9728, alphaMode MASK)",
+  "props": {
+    "rievel_stall_orange": {
+      "note": "市場のオレンジ白ストライプ魔法雑貨屋台",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 3.1,
+      "png": {
+        "width_px": 779,
+        "height_px": 719,
+        "transparent_ratio": 0.3239,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 3.359,
+        "height_m": 3.1,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 783124
+      }
+    },
+    "rievel_barrel_bright": {
+      "note": "明るいオーク材の木製樽",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 0.9,
+      "png": {
+        "width_px": 528,
+        "height_px": 754,
+        "transparent_ratio": 0.1724,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 0.63,
+        "height_m": 0.9,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 477472
+      }
+    },
+    "rievel_crates_sacks_bright": {
+      "note": "明るい木箱・麻袋・陶器壺セット",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.05,
+      "png": {
+        "width_px": 755,
+        "height_px": 666,
+        "transparent_ratio": 0.3158,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.19,
+        "height_m": 1.05,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 581432
+      }
+    },
+    "rievel_bakery_rack": {
+      "note": "パン屋前のバゲット＆焼き菓子陳列棚",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.65,
+      "png": {
+        "width_px": 780,
+        "height_px": 849,
+        "transparent_ratio": 0.2876,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.516,
+        "height_m": 1.65,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 943280
+      }
+    },
+    "rievel_bench_bright": {
+      "note": "明るい木板＆金装飾の公園ベンチ",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 0.95,
+      "png": {
+        "width_px": 800,
+        "height_px": 744,
+        "transparent_ratio": 0.5286,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.022,
+        "height_m": 0.95,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 624704
+      }
+    },
+    "rievel_notice_board": {
+      "note": "星紋章＆紫紺瓦屋根付きの街角掲示板",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 2.15,
+      "png": {
+        "width_px": 702,
+        "height_px": 754,
+        "transparent_ratio": 0.406,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 2.002,
+        "height_m": 2.15,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 578292
+      }
+    },
+    "rievel_signpost": {
+      "note": "街道用の木製道標サインポスト（無地）",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.95,
+      "png": {
+        "width_px": 698,
+        "height_px": 814,
+        "transparent_ratio": 0.7234,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.672,
+        "height_m": 1.95,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 419300
+      }
+    },
+    "rievel_well_bright": {
+      "note": "明るい砂岩＆青紫瓦屋根の村井戸",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 2.55,
+      "png": {
+        "width_px": 638,
+        "height_px": 886,
+        "transparent_ratio": 0.3568,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.836,
+        "height_m": 2.55,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 736564
+      }
+    },
+    "rievel_pine_tree": {
+      "note": "街外れ・街道用の鮮やかな針葉樹",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 5.8,
+      "png": {
+        "width_px": 528,
+        "height_px": 903,
+        "transparent_ratio": 0.5293,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 3.391,
+        "height_m": 5.8,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 545044
+      }
+    },
+    "rievel_shrub_flowers": {
+      "note": "花咲く丸い庭木・低木",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.1,
+      "png": {
+        "width_px": 708,
+        "height_px": 600,
+        "transparent_ratio": 0.288,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.298,
+        "height_m": 1.1,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 594056
+      }
+    },
+    "rievel_terracotta_pots": {
+      "note": "玄関先用テラコッタ鉢植えペア",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 0.7,
+      "png": {
+        "width_px": 662,
+        "height_px": 585,
+        "transparent_ratio": 0.3828,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 0.792,
+        "height_m": 0.7,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 494092
+      }
+    },
+    "rievel_pillar_lantern": {
+      "note": "階段・橋用の石造りランタン柱（蔦付き）",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 2.4,
+      "png": {
+        "width_px": 303,
+        "height_px": 861,
+        "transparent_ratio": 0.4642,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 0.845,
+        "height_m": 2.4,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 329036
+      }
+    },
+    "rievel_alchemy_table": {
+      "note": "研究工房用の錬金術作業台＆フラスコ棚",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.85,
+      "png": {
+        "width_px": 800,
+        "height_px": 677,
+        "transparent_ratio": 0.3808,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 2.186,
+        "height_m": 1.85,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 851428
+      }
+    },
+    "rievel_mana_crystal": {
+      "note": "広場・遺跡用の光るマナ結晶クラスター",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.6,
+      "png": {
+        "width_px": 767,
+        "height_px": 762,
+        "transparent_ratio": 0.3744,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.61,
+        "height_m": 1.6,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 761940
+      }
+    },
+    "rievel_weapon_rack": {
+      "note": "闘技場・衛兵所用の武器＆盾立て",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.5,
+      "png": {
+        "width_px": 712,
+        "height_px": 718,
+        "transparent_ratio": 0.4239,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 1.487,
+        "height_m": 1.5,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 558528
+      }
+    },
+    "rievel_magic_brazier": {
+      "note": "王城・街門用の青い魔法炎の篝火台",
+      "anchor": "bottom_center (0, 0, 0)",
+      "recommended_height_m": 1.45,
+      "png": {
+        "width_px": 478,
+        "height_px": 851,
+        "transparent_ratio": 0.4954,
+        "has_alpha_channel": true
+      },
+      "glb": {
+        "reloaded": true,
+        "width_m": 0.814,
+        "height_m": 1.45,
+        "min_y": 0.0,
+        "sampler_magFilter": 9728,
+        "alphaMode": "MASK",
+        "glb_size_bytes": 457144
+      }
+    }
+  },
+  "unverified": [
+    "Godot Engine runtime import & billboard/Y-sort check (Godot not installed in sandbox)"
+  ]
+}
