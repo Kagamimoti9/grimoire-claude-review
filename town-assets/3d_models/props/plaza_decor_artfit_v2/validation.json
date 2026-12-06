@@ -1,0 +1,302 @@
+{
+  "memorial_stele": {
+    "size_m": [
+      2.0,
+      2.930000066757202,
+      0.9999999701976776
+    ],
+    "triangles": 27756,
+    "bytes": 3814560,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "sage_statue": {
+    "size_m": [
+      1.5623632669448853,
+      3.4000000953674316,
+      0.949999988079071
+    ],
+    "triangles": 25664,
+    "bytes": 3324824,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "heraldic_banner_pillar": {
+    "size_m": [
+      1.5528090000152588,
+      3.0,
+      0.3674999922513962
+    ],
+    "triangles": 14544,
+    "bytes": 3715372,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "heraldic_banner_base": {
+    "size_m": [
+      0.8765856921672821,
+      3.0,
+      0.3674999922513962
+    ],
+    "triangles": 9044,
+    "bytes": 1576572,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "heraldic_banner_cloth": {
+    "size_m": [
+      0.7012685835361481,
+      1.4250000715255737,
+      0.02500000037252903
+    ],
+    "triangles": 4404,
+    "bytes": 1197692,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "heraldic_banner_lamp": {
+    "size_m": [
+      0.375679612159729,
+      0.6749999523162842,
+      0.13224322348833084
+    ],
+    "triangles": 1096,
+    "bytes": 943884,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_small_3m": {
+    "size_m": [
+      2.9423558712005615,
+      1.9199999570846558,
+      2.9423558712005615
+    ],
+    "triangles": 644,
+    "bytes": 325092,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_small_3m_body": {
+    "size_m": [
+      2.9423558712005615,
+      1.2200000286102295,
+      2.9423558712005615
+    ],
+    "triangles": 552,
+    "bytes": 210440,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_small_3m_water": {
+    "size_m": [
+      2.5799999237060547,
+      0.7399999499320984,
+      2.5799999237060547
+    ],
+    "triangles": 80,
+    "bytes": 75900,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_small_3m_fx": {
+    "size_m": [
+      1.5399999618530273,
+      1.4899999499320984,
+      1.5399999618530273
+    ],
+    "triangles": 12,
+    "bytes": 39536,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_round_4m": {
+    "size_m": [
+      3.9231410026550293,
+      2.2272000312805176,
+      3.9231410026550293
+    ],
+    "triangles": 644,
+    "bytes": 344188,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_round_4m_body": {
+    "size_m": [
+      3.9231410026550293,
+      1.4151999950408936,
+      3.9231410026550293
+    ],
+    "triangles": 552,
+    "bytes": 229540,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_round_4m_water": {
+    "size_m": [
+      3.5799999237060547,
+      0.9272000193595886,
+      3.5799999237060547
+    ],
+    "triangles": 80,
+    "bytes": 75900,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_round_4m_fx": {
+    "size_m": [
+      1.7863999605178833,
+      1.7972000241279602,
+      1.7863999605178833
+    ],
+    "triangles": 12,
+    "bytes": 39536,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_wall_4m": {
+    "size_m": [
+      3.6500000953674316,
+      3.2300000190734863,
+      2.2754218578338623
+    ],
+    "triangles": 41858,
+    "bytes": 4451044,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_wall_4m_body": {
+    "size_m": [
+      3.6500000953674316,
+      3.2300000190734863,
+      2.2754218578338623
+    ],
+    "triangles": 41820,
+    "bytes": 4368612,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_wall_4m_water": {
+    "size_m": [
+      1.899999976158142,
+      0.0,
+      1.8999999463558197
+    ],
+    "triangles": 32,
+    "bytes": 60020,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_wall_4m_fx": {
+    "size_m": [
+      1.100000023841858,
+      0.940000057220459,
+      0.0
+    ],
+    "triangles": 6,
+    "bytes": 23224,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "star_armillary_monument": {
+    "size_m": [
+      1.7200000286102295,
+      3.6600000858306885,
+      1.305619478225708
+    ],
+    "triangles": 13580,
+    "bytes": 1693164,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "star_armillary_pedestal": {
+    "size_m": [
+      1.649999976158142,
+      1.3799999952316284,
+      0.9700000286102295
+    ],
+    "triangles": 11384,
+    "bytes": 1480332,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "star_armillary_rotor": {
+    "size_m": [
+      1.7200000286102295,
+      2.2799999713897705,
+      1.305619478225708
+    ],
+    "triangles": 2196,
+    "bytes": 213220,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_large_variant_6m": {
+    "size_m": [
+      5.9261298179626465,
+      4.519999980926514,
+      5.9261298179626465
+    ],
+    "triangles": 3000,
+    "bytes": 477404,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_large_variant_6m_body": {
+    "size_m": [
+      5.9261298179626465,
+      4.519999980926514,
+      5.9261298179626465
+    ],
+    "triangles": 2884,
+    "bytes": 382496,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_large_variant_6m_water": {
+    "size_m": [
+      5.559999942779541,
+      0.9599999189376831,
+      5.559999942779541
+    ],
+    "triangles": 104,
+    "bytes": 78492,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  },
+  "fountain_large_variant_6m_fx": {
+    "size_m": [
+      2.634153127670288,
+      1.0199999809265137,
+      2.880000114440918
+    ],
+    "triangles": 12,
+    "bytes": 17204,
+    "texture_match": true,
+    "nearest": true,
+    "reloaded": true
+  }
+}
