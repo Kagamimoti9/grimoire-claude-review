@@ -1,0 +1,10 @@
+rievel_market_stall {'file': 'rievel_market_stall.glb', 'width_m': 3.373, 'height_m': 3.1, 'depth_m': 1.9, 'min_y': 0.0, 'triangles': 11728, 'meshes': 15, 'normals_all': True, 'nearest_all': True, 'bytes': 570472}
+rievel_stall_orange {'file': 'rievel_stall_orange.glb', 'width_m': 3.359, 'height_m': 3.1, 'depth_m': 1.9, 'min_y': 0.0, 'triangles': 7680, 'meshes': 14, 'normals_all': True, 'nearest_all': True, 'bytes': 427564}
+rievel_merchant_cart {'file': 'rievel_merchant_cart.glb', 'width_m': 1.64, 'height_m': 1.65, 'depth_m': 2.059, 'min_y': 0.0, 'triangles': 9320, 'meshes': 13, 'normals_all': True, 'nearest_all': True, 'bytes': 411616}
+rievel_well_bright {'file': 'rievel_well_bright.glb', 'width_m': 1.836, 'height_m': 2.55, 'depth_m': 1.5781, 'min_y': 0.0, 'triangles': 6648, 'meshes': 17, 'normals_all': True, 'nearest_all': True, 'bytes': 346228}
+rievel_bench_bright {'file': 'rievel_bench_bright.glb', 'width_m': 1.6, 'height_m': 0.95, 'depth_m': 0.69, 'min_y': 0.0, 'triangles': 2952, 'meshes': 4, 'normals_all': True, 'nearest_all': True, 'bytes': 132996}
+rievel_street_lamp {'file': 'rievel_street_lamp.glb', 'width_m': 0.947, 'height_m': 3.4, 'depth_m': 0.76, 'min_y': 0.0, 'triangles': 4040, 'meshes': 8, 'normals_all': True, 'nearest_all': True, 'bytes': 200148}
+rievel_flower_planter {'file': 'rievel_flower_planter.glb', 'width_m': 1.5, 'height_m': 0.85, 'depth_m': 0.82, 'min_y': 0.0, 'triangles': 268, 'meshes': 8, 'normals_all': True, 'nearest_all': True, 'bytes': 614224}
+rievel_notice_board {'file': 'rievel_notice_board.glb', 'width_m': 2.002, 'height_m': 2.15, 'depth_m': 0.8642, 'min_y': 0.0, 'triangles': 3228, 'meshes': 15, 'normals_all': True, 'nearest_all': True, 'bytes': 265260}
+memorial_stele {'file': 'memorial_stele.glb', 'width_m': 2.0, 'height_m': 2.93, 'depth_m': 1.0, 'min_y': 0.0, 'triangles': 12048, 'meshes': 4, 'normals_all': True, 'nearest_all': True, 'bytes': 425112}
+sage_statue {'file': 'sage_statue.glb', 'width_m': 1.56, 'height_m': 3.4, 'depth_m': 0.95, 'min_y': 0.0, 'triangles': 15020, 'meshes': 4, 'normals_all': True, 'nearest_all': True, 'bytes': 488820}
