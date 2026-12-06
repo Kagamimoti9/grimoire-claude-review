@@ -1,0 +1,78 @@
+{
+  "bounds": [
+    [
+      -4.665500164031982,
+      0.0,
+      -3.299999952316284
+    ],
+    [
+      4.665500164031982,
+      7.309999942779541,
+      3.299999952316284
+    ]
+  ],
+  "dimensions_W_D_H": [
+    9.331000328063965,
+    6.599999904632568,
+    7.309999942779541
+  ],
+  "triangles": 18447,
+  "materials": 31,
+  "embedded_textures_matching_source": {
+    "shop_front": true,
+    "left_wall": true,
+    "shop_return": true,
+    "rear_wall": true,
+    "foundation": true,
+    "wood": true,
+    "roof_under": true,
+    "tile": true,
+    "ridge_tile": true,
+    "front_gable": true,
+    "gable_beam": true,
+    "dormer_front": true,
+    "dormer_rear": true,
+    "floor_stone": true,
+    "floor_top": true,
+    "forge_floor_edge": true,
+    "forge_wall": true,
+    "stone": true,
+    "post_left": true,
+    "column_wood": true,
+    "column_stone": true,
+    "post_right": true,
+    "forge_gable": true,
+    "forge_beam": true,
+    "rear_gable": true,
+    "chimney_stone": true,
+    "chimney_band": true,
+    "chimney_cap": true,
+    "step_face": true,
+    "step_top": true,
+    "sign_bracket": true
+  },
+  "glb_bytes": 3087848,
+  "sampler": "NEAREST",
+  "front": "-Z",
+  "up": "Y",
+  "godot_tested": false,
+  "glb_reload": true,
+  "embedded_images": 31,
+  "samplers": [
+    {
+      "magFilter": 9728,
+      "minFilter": 9728,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "preview_renderer": "VTK orthographic rendering of reloaded GLB geometry, UVs and verified identical PNG textures",
+  "rendered_views": [
+    "front_5deg",
+    "preview",
+    "other_side",
+    "rear"
+  ],
+  "collision_tested": false,
+  "mobile_performance_tested": false
+}
