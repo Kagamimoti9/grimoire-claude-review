@@ -1,0 +1,158 @@
+{
+  "models": [
+    {
+      "file": "trial_ruins_assembled_v1.glb",
+      "dimensions_W_D_H": [
+        20.632500648498535,
+        11.0600004196167,
+        8.824999809265137
+      ],
+      "triangles": 3856,
+      "images": 27,
+      "embedded": true,
+      "bytes": 3638184,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 10497,
+          "wrapT": 10497
+        }
+      ],
+      "reloaded": true,
+      "embedded_images_pixel_match": 27,
+      "all_embedded_images_match": true
+    },
+    {
+      "file": "trial_ruins_body_v1.glb",
+      "dimensions_W_D_H": [
+        20.632500648498535,
+        11.0600004196167,
+        8.824999809265137
+      ],
+      "triangles": 3634,
+      "images": 21,
+      "embedded": true,
+      "bytes": 3506120,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 10497,
+          "wrapT": 10497
+        }
+      ],
+      "reloaded": true,
+      "embedded_images_pixel_match": 21,
+      "all_embedded_images_match": true
+    },
+    {
+      "file": "trial_ruins_magic_glow.glb",
+      "dimensions_W_D_H": [
+        5.5,
+        0.0,
+        4.525000095367432
+      ],
+      "triangles": 6,
+      "images": 6,
+      "embedded": true,
+      "bytes": 118600,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 10497,
+          "wrapT": 10497
+        }
+      ],
+      "reloaded": true,
+      "embedded_images_pixel_match": 6,
+      "all_embedded_images_match": true
+    },
+    {
+      "file": "trial_ruins_braziers.glb",
+      "dimensions_W_D_H": [
+        7.752500057220459,
+        1.1399998664855957,
+        1.8300000429153442
+      ],
+      "triangles": 216,
+      "images": 3,
+      "embedded": true,
+      "bytes": 72816,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 10497,
+          "wrapT": 10497
+        }
+      ],
+      "reloaded": true,
+      "embedded_images_pixel_match": 3,
+      "all_embedded_images_match": true
+    },
+    {
+      "file": "trial_ruins_rubble.glb",
+      "dimensions_W_D_H": [
+        2.240000009536743,
+        1.0,
+        0.5
+      ],
+      "triangles": 36,
+      "images": 1,
+      "embedded": true,
+      "bytes": 18180,
+      "samplers": [
+        {
+          "magFilter": 9728,
+          "minFilter": 9728,
+          "wrapS": 10497,
+          "wrapT": 10497
+        }
+      ],
+      "reloaded": true,
+      "embedded_images_pixel_match": 1,
+      "all_embedded_images_match": true
+    },
+    {
+      "file": "trial_ruins_geometry_v1.glb",
+      "dimensions_W_D_H": [
+        20.632500648498535,
+        11.0600004196167,
+        8.824999809265137
+      ],
+      "triangles": 3850,
+      "images": 0,
+      "embedded": true,
+      "bytes": 241528,
+      "samplers": [],
+      "reloaded": true,
+      "embedded_images_pixel_match": 0,
+      "all_embedded_images_match": true
+    }
+  ],
+  "entry_width": 3.075,
+  "entry_height_above_floor": 3.7375000000000003,
+  "front": "-Z",
+  "up": "Y",
+  "floor_height": 1.1500000000000001,
+  "godot_tested": false,
+  "preview_renderer": "VTK 9.6 offscreen from reloaded GLB",
+  "preview_files": [
+    "entry.png",
+    "front_5deg.png",
+    "other_side.png",
+    "preview.png",
+    "rear.png",
+    "right.png"
+  ],
+  "back_wall_closed": true,
+  "recommended_transition_position_m": [
+    0,
+    1.15,
+    2.5
+  ],
+  "collision_tested": false,
+  "emissive_rendering_in_godot_tested": false
+}
